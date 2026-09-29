@@ -29,6 +29,8 @@ Week 14-20/09/26
 * Define project goals
 
 Week 21-27/09/26
+*Troubleshooting RC control
+
 * Select camera and processing hardware
 * Mount and connect camera
 * Concept for perception-control architecture
