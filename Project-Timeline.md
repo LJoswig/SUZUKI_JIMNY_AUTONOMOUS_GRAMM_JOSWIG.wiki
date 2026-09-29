@@ -10,14 +10,14 @@
 
 ***
 
-### **Goals**
+# **Project Goals**
 * Restore existing system ⊇ hardware fixes, cable management, system setup, reliable RC control
 * Integrate camera-based perception into control system ⊇ image processing, road detection, basic obstacle detection, perception data output, corresponding actuator reactions
 * Develop autonomous navigation ⊇ GPS-based localization, waypoint navigation, global path planning, local path planning
 * Improve hardware and safety ⊇ dust protection, independent emergency braking system
 * Create GitHub repository ⊇ source code, Wiki documentation, wiring diagram, results, future work
 
-# **Weekly Plan**
+# **Project Roadmap**
 Weekly @Friday
 
 Week 14-20/09/26
