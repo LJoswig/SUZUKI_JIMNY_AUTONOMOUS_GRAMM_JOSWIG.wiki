@@ -50,3 +50,28 @@ Week 09-15/11/26
 
 Week 16-20/11/26
 * Finalize GitHub repository ⊇ code, documentation, results, future work
+
+
+# Diary
+
+Week 14-20/09 Overview System Architecture
+* Cable plan and understand hardware
+* repair cabling
+* understand software
+* establish ssh connection
+* Software from Herelink RC up until ROS-Nodes established (Herelink -> Cubepilot -> Jetson)
+* Witnessed brake initialization problems
+
+Week 21-27/09 Electronics Debugging
+* investigate Arduino messages, reflash all of them after suspicious messages (different baud rate)
+* used Arduino IDE with Serial Monitor to test steering and brake independently of the rest of the system -> steering reacts to RC input 
+* Understand brake initialization problems -> try to not touch brake during homing, otherwise restart braking system
+* Understood warmup behavior of car (rpm goes up to 2000-3000 for some seconds during first engine start of the car, let it calm down with brakes active)
+* Ruled out Problems to AxelBrake its CAN Communication 
+* Checked individual hardware components for functionality (arduinos and CAN Modules), understood PCB layouts for better interpretation of LED behaviour
+* Used Logic Analyzer to directly read CAN messages -> Sterfboard is in Emergency because there is no heartbeat from AxelBrake
+
+Week 28/09-04/10 RC Control Victory
+* Used small test scripts to check individual functions of arduino and CAN Module on AxelBrake -> found out CAN Module is broken in a sense where it received messages but could not send them 
+* Changed CAN Module which resulted in RC controllable car
+* Documentation of Troubleshooting up to this point
