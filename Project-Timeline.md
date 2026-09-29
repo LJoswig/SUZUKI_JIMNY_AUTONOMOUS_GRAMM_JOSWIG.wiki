@@ -1,6 +1,6 @@
 # **Daily ToDos** 
 * Troubleshooting doku (Lisa)
-* Plan updaten (Caro)
+x Plan updaten (Caro)
 * KiCAD klon (Lisa)
 * Kabelplan fertig (Caro) 
 
@@ -31,33 +31,39 @@ Week 14-20/09/26
 Week 21-27/09/26
 *Troubleshooting RC control
 
-* Select camera and processing hardware
-* Mount and connect camera
-* Concept for perception-control architecture
-* Define image-processing output for vehicle control
-
 Week 28/09-04/10/26
-* Implement road detection
-* Implement camera nodes and data output
-* Test road detection with live camera data
-* Develop dust-protection concept
+* Re-establish and familiarize with RC control
+* Vibration and dust-proofing concept
+* Integration of Vibration and dust-proofing
 
 Week 05-11/10/26
-* Integrate perception output into vehicle control
-* Generate autonomous steering, throttle and braking commands from perception data
-* Test autonomous control at low speed on a simple dirt road
-* Evaluate rover restoration for testing
+* Mount and connect camera
+* evaluate existing image processing and road detection
+* select processing hardware
+* Concept for perception-control architecture
+* Define image-processing output for vehicle control (msg definition)
 
 Week 12-18/10/26
-* Buffer for previous tasks
+* film roads while driving manually/rc-controlled 
+* Implement camera nodes and data output
+* Implement road detection
+* Test road detection with live camera data (without acutuation access)
 
 Week 19-25/10/26
-* First darft for navigation architecture
-* Evaluate map options for global path planning
+* Integrate perception output into vehicle control
+* Generate autonomous steering, throttle and braking commands from perception data
+* Test autonomous road following at low speed on a simple dirt road
+* (Evaluate rover restoration for testing)
 
 Week 26/10-01/11/26
+* First draft for navigation architecture
+* Evaluate map options for global path planning
+* choose path planning algorithm -> what is there from autopilot?
+* draft sensor integration
 
 Week 02-08/11/26
+* Implementation of path planning
+* Debugging and Troubleshooting
 
 Week 09-15/11/26
 * Final system testing
