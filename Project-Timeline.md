@@ -1,3 +1,15 @@
+# **Daily ToDos** 
+* Troubleshooting doku (Lisa)
+* Plan updaten (Caro)
+* KiCAD klon (Lisa)
+* Kabelplan fertig (Caro) 
+
+* Vibration damping concept (Lisa&Caro)
+* Practice RC control and become more comfortable (Lisa&Caro)
+* ssh from Lisas Computer (Lisa&Caro)
+
+***
+
 ### **Goals**
 * Restore existing system ⊇ hardware fixes, cable management, system setup, reliable RC control
 * Integrate camera-based perception into control system ⊇ image processing, road detection, basic obstacle detection, perception data output, corresponding actuator reactions
@@ -5,7 +17,7 @@
 * Improve hardware and safety ⊇ dust protection, independent emergency braking system
 * Create GitHub repository ⊇ source code, Wiki documentation, wiring diagram, results, future work
 
-### **Weekly Plan**
+# **Weekly Plan**
 Weekly @Friday
 
 Week 14-20/09/26
@@ -52,7 +64,7 @@ Week 16-20/11/26
 * Finalize GitHub repository ⊇ code, documentation, results, future work
 
 
-# Diary
+# **Diary**
 
 Week 14-20/09 Overview System Architecture
 * Cable plan and understand hardware
@@ -75,3 +87,17 @@ Week 28/09-04/10 RC Control Victory
 * Used small test scripts to check individual functions of arduino and CAN Module on AxelBrake -> found out CAN Module is broken in a sense where it received messages but could not send them 
 * Changed CAN Module which resulted in RC controllable car
 * Documentation of Troubleshooting up to this point
+
+Week 05-11/10 
+
+Week 12-18/10
+
+Week 19-25/10
+
+Week 26/10-1/11
+
+Week 02-08/11
+
+Week 09-15/11
+
+Week 16-22/11
