@@ -1,15 +1,76 @@
 #  Operation Guide: Jetson & RC Jimny
 
-This wiki page covers Jetson setup, SSH access, ROS 2 startup, and RC control of the Jimny.
+This wiki page covers Jetson setup, SSH access, ROS Nodes running, and RC control of the Jimny. Read this page in full before operating the system.
 
 ***
-## 1. Jeston Hardware Connections
+## 1. Jetson Hardware Connection
 <!-- Insert photo of the Jetson with all cables connected. -->
 <!--Insert photo of car battery cable for boards/drivers -->
 <!--Insert photo of Jetson with DCDC converter and battery)-->
 Before powering on the system, check that all wiring is securely connected (see [Wiring Diagram](LINK)).
-1. **Car battery:** Connect the cable from the vehicle’s 12 V battery to the supply cable for the boards and motor drivers.
+1. **Car battery:** Connect the cable from the vehicle’s 12 V battery to the supply cable for the boards and motor driver.
 2. **HDMI dummy plug:** Connect it **before powering on the Jetson**. It simulates a connected monitor and is used for headless operation in the current setup.
 3. **Lithium-ion battery:** Plug the power supply cable into the Jetson. A DC–DC converter is connected between the battery and the Jetson. ⚠️ **Warning:** Check the voltage of the 6S Li-ion battery (10500 mAh) with a multimeter before use. It should be above 24 V for an estimated runtime of 2–3 hours. Recharge the battery if its voltage drops below 21 V.
 4. **Cube Orange:** Plug the Cube Orange USB cable into the vertical slot of the Jetson.
-5. **Steering Board and SteerfBoard:** Plug the two USB cables into the horizontal USB ports (one top and one bottom). The physical order does not matter: identify each board’s serial device path in the terminal.
+5. **Steering Board and SteerfBoard:** Plug the two USB cables into the horizontal USB ports (one top and one bottom). The physical order does not matter.
+
+***
+## 2. Jetson SSH Connection
+All the working repository is currently on the Jetson. To control it, you need to access it via SSH from your laptop.
+
+1. Connect your laptop to the Jetson using an Ethernet cable.
+2. Open a Linux terminal on your laptop and identify its Ethernet interface name:
+
+   ```bash
+   ip link
+   ```
+
+   Look for a name like `enp3s0`, `eno1`, or `eth0`.
+3. The Jetson’s Ethernet IP address is `192.168.50.2` in this setup. Assign the IP `192.168.50.10` to your      laptop. In both commands below, replace `enp3s0` with the interface name you found in step 2:
+
+   ```bash
+   sudo ip addr add 192.168.50.10/24 dev enp3s0
+   sudo ip link set enp3s0 up
+   ```
+4. Test the network connection:
+
+   ```bash
+   ping 192.168.50.2
+   ```
+
+   Press Ctrl+C to stop the command.
+5. If it pings successfully, SSH from laptop into the Jetson (password is `admin`):
+
+   ```bash
+   ssh user@192.168.50.2
+   ```
+
+---
+
+##  3. Boot Procedure
+1. Connect the Jetson and hardware as described in [Section 1](#1-jetson-hardware-connection) (Jetson Hardware Connection).
+2. Connect the Ethernet cable from your laptop to the Jetson.
+3. Switch the Jimny’s ignition ON, but **do not start the engine yet**.
+4. Open **4 separate terminals** on your laptop and connect to the Jetson via SSH in each one.
+
+### Identify USB Ports
+
+Before running the ROS nodes, list the serial device files:
+
+```bash
+ls /dev/tty*CH* /dev/ttyUSB*
+```
+
+Possible device files include `/dev/ttyUSB0` and `/dev/ttyUSB1`, or with installed CH341 driver `/dev/ttyCH341USB0` and `/dev/ttyCH341USB1`.
+
+To identify which device file belongs to each board, monitor USB events:
+
+```bash
+sudo dmesg -w
+```
+Disconnect and reconnect one board’s USB cable at a time to identify its device file in the terminal.
+
+**Note:** Linux device files may change after a reboot; check them before each session.
+
+### Running ROS2 Nodes
+Run one of the following command blocks in each of the 4 opened terminals.
