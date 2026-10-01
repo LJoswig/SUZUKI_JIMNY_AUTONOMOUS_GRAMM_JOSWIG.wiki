@@ -1,4 +1,4 @@
-# **Daily ToDos** 
+# **Daily To-Dos** 
 * Troubleshooting doku (Lisa)
 x Plan updaten (Caro)
 * KiCAD klon (Lisa)
@@ -6,7 +6,7 @@ x Plan updaten (Caro)
 
 * Vibration damping concept (Lisa&Caro)
 * Practice RC control and become more comfortable (Lisa&Caro)
-* ssh from Lisas Computer (Lisa&Caro)
+x ssh from Lisas Computer (Lisa&Caro)
 
 ***
 
