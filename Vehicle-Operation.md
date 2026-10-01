@@ -101,5 +101,5 @@ python3 ackermann_to_steering_serial_final.py /dev/ttyUSB0
 cd ~/workspaces/jimny/jimny_ws
 ros2 run mode_switching switch
 ```
-Insert screenshot of running Terminals
+Insert screenshot of running Terminals + 
 for each #Output:
