@@ -70,7 +70,36 @@ sudo dmesg -w
 ```
 Disconnect and reconnect one board’s USB cable at a time to identify its device file in the terminal.
 
-**Note:** Linux device files may change after a reboot; check them before each session.
+**Note:** Linux device files may change after a reboot/reconnection; check before each session.
 
 ### Running ROS2 Nodes
 Run one of the following command blocks in each of the 4 opened terminals.
+
+**Terminal 1 (cuberos):**
+```bash
+cd ~/workspaces/jimny/jimny_ws
+ros2 run cuberos cuberos_node.py
+```
+**Terminal 2 (to_vehicle):**
+```bash
+cd ~/workspaces/jimny/jimny_ws
+ros2 run to_vehicle to_vehicle /dev/ttyUSB1 
+# /device file of SteerfBoard
+# Use the line below if you installed a CH341 driver:
+# ros2 run to_vehicle to_vehicle /dev/ttyCH341USB1
+```
+**Terminal 3 (ackermann_to_steering):**
+```bash
+cd ~/ackermann_to_steering_serial
+python3 ackermann_to_steering_serial_final.py /dev/ttyUSB0
+# /device file of Steering Board
+# Use the line below if you installed a CH341 driver:
+# python3 ackermann_to_steering_serial_final.py /dev/ttyCH341USB0
+```
+**Terminal 4 (mode_switching):**
+```bash
+cd ~/workspaces/jimny/jimny_ws
+ros2 run mode_switching switch
+```
+Insert screenshot of running Terminals
+for each #Output:
