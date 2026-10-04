@@ -106,15 +106,17 @@ for each #Output:
 
 ## 🛠 5. Troubleshooting
 
-**Issue:** Missing CH341 driver - If the /dev/ttyCH341* ports are missing after rebooting, the ch341.ko driver may not have been loaded automatically.
+**Issue:** CH341 driver not loaded after reboot
 
-**Solution:** Verify whether the driver is loaded and the serial ports are available:
+Missing CH341 driver - if the `/dev/ttyCH341*` ports are missing after rebooting, the driver may not have been loaded automatically.
+
+**Solution:** Verify whether the CH341 driver is loaded and the serial ports are available:
 ```bash
 lsmod | grep ch341
 ls /dev/ttyCH341* /dev/ttyUSB*
 ```
-If the first command shows no output, the ch341 module is not loaded.
-Install the driver to enable automatic loading at boot:
+If the first command shows no output the driver is not loaded.
+Install the driver using the supplied Makefile:
 ```bash
 cd ~/ch341ser_linux-main/driver
 sudo make install
