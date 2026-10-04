@@ -103,3 +103,23 @@ ros2 run mode_switching switch
 ```
 Insert screenshot of running Terminals + 
 for each #Output:
+
+## 🛠 5. Troubleshooting
+
+**Issue:** Missing CH341 driver - If the /dev/ttyCH341* ports are missing after rebooting, the ch341.ko driver may not have been loaded automatically.
+
+**Solution:** Verify whether the driver is loaded and the serial ports are available:
+```bash
+lsmod | grep ch341
+ls /dev/ttyCH341* /dev/ttyUSB*
+```
+If the first command shows no output, the ch341 module is not loaded.
+Install the driver to enable automatic loading at boot:
+```bash
+cd ~/ch341ser_linux-main/driver
+sudo make install
+```
+After restarting the Jetson, repeat the checks above to confirm that the driver is loaded and the connected adapters appear.
+
+
+Notes:USB Treiber, ros2 run topic signal_error Hinweis Jetson, Arduino reflash, ...
