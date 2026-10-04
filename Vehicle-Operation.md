@@ -113,7 +113,7 @@ ros2 topic echo <topic_name>
 |---|---|
 | **1 – `cuberos`** | Receives CubePilot data and publishes GPS, RC inputs, IMU, and heartbeat data as ROS topics. |
 | **2 – `to_vehicle`** | Displays connection status, outgoing commands (`CMD_TO_STERF`), and serial errors. Saves SteerfBoard debug data to a CSV file. |
-| **3 – `ackermann_to_steering`** | Sends steering commands to the Steering Board via serial communication. |
+| **3 – `ackermann_to_steering`** | Sends steering commands to the Steering Board via serial communication. 
 | **4 – `mode_switching`** | Selects the command source based on the operating mode and displays ARM/DISARM status. |
 
 
