@@ -106,22 +106,21 @@ for each #Output:
 
 ## 🛠 5. Troubleshooting
 
-**Issue:** CH341 driver not loaded after reboot
+**Issue:** CH341 driver not loaded after reboot - the driver file ch341.ko is already on the Jetson, but it may not load automatically after restarting. As a result, the USB ports for the connected boards may not appear under /dev/ttyCH341* or /dev/ttyUSB*.
 
-Missing CH341 driver - if the `/dev/ttyCH341*` ports are missing after rebooting, the driver may not have been loaded automatically.
-
-**Solution:** Verify whether the CH341 driver is loaded and the serial ports are available:
+**Solution:** Check whether the driver is loaded and the serial ports are available:
 ```bash
 lsmod | grep ch341
 ls /dev/ttyCH341* /dev/ttyUSB*
 ```
-If the first command shows no output the driver is not loaded.
-Install the driver using the supplied Makefile:
+If the first command shows no output, the CH341 driver is not loaded. Install the driver so it loads automatically after rebooting:
 ```bash
 cd ~/ch341ser_linux-main/driver
 sudo make install
 ```
-After restarting the Jetson, repeat the checks above to confirm that the driver is loaded and the connected adapters appear.
+After rebooting, verify that the driver is loaded and the serial ports are available.
+
+
 
 
 Notes:USB Treiber, ros2 run topic signal_error Hinweis Jetson, Arduino reflash, ...
