@@ -94,6 +94,8 @@ Week 28/09-04/10 RC Control Victory
 * Used small test scripts to check individual functions of arduino and CAN Module on AxelBrake -> found out CAN Module is broken in a sense where it received messages but could not send them 
 * Changed CAN Module which resulted in RC controllable car
 * Documentation of Troubleshooting up to this point
+* repaired brake + understood it further -> future todo maybe change motor adapter to an excenter or something else
+* made box for electronics on left side incl. vibration proofing
 
 Week 05-11/10 
 
