@@ -1,12 +1,11 @@
-# **Daily To-Dos** 
-* Troubleshooting doku (Lisa)
-x Plan updaten (Caro)
+# **To-Do-Now** 
+* 420 Steering Target Degree error
+* Vehicle Operation + Troubleshooting wiki (Lisa)
 * KiCAD klon (Lisa)
 * Kabelplan fertig (Caro) 
-
-* Vibration damping concept (Lisa&Caro)
+* Vibration damping concept + emergency button mount (Lisa&Caro)
 * Practice RC control and become more comfortable (Lisa&Caro)
-x ssh from Lisas Computer (Lisa&Caro)
+
 
 ***
 
