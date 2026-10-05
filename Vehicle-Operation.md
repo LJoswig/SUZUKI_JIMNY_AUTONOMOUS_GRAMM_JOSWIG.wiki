@@ -117,6 +117,23 @@ ros2 topic echo <topic_name>
 | **3 – `ackermann_to_steering`** | Steering Board serial connection status and sent steering commands (target steering angle and target steering rate). |
 | **4 – `mode_switching`** | Operating mode and ARM/DISARM status, RC command values (steering input, target steering rate, target steering angle, target velocity), published Ackermann commands, and safety/error messages. |
 
+## 🏁 4. RC Control
+
+### Ready to drive
+Once the 4 terminals are running without errors:
+1. Start the car engine.
+2. Turn on the Herelink handheld controller.
+3. Select Manual mode.
+4. Arm.
+
+### 🛑 Safe Shutdown (CRUCIAL)
+To avoid OS corruption on the Jetson, **ALWAYS do this before disconnecting power from the Jetson**.
+Stop the ROS Nodes. Go to one of the SSH terminals and run:
+```bash
+sudo poweroff
+```
+Wait for the Jetson LEDs to turn off completely before disconnecting the power source.
+
 ## 🛠 5. Troubleshooting
 
 **Issue:** CH341 driver not loaded after reboot - the driver file ch341.ko is already on the Jetson, but it may not load automatically after restarting. As a result, the USB ports for the connected boards may not appear under /dev/ttyCH341* or /dev/ttyUSB*.
@@ -185,4 +202,4 @@ d
 ```
 
 
-Notes: AxelBrake Ziffern, Terminal Notes
+Notes: AxelBrake Ziffern, Terminal Notes, Pictures
