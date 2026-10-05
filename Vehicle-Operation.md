@@ -177,7 +177,7 @@ Python:   baud_rate = 115200
 Arduino:  Serial.begin(115200);
 ```
 
-**Issue:** No longitudinal control; the vehicle does not respond to throttle or brake commands.
+**Issue:** No longitudinal control - the vehicle does not respond to throttle or brake commands.
 
 **Solution:** The SteerfBoard selects and sends the operating mode via CAN bus to the AxelBrake and Brake Board: MANUAL (0), AUTO (1), or EMERGENCY (2). Check the SteerfBoard debug CSV file for troubleshooting:
 ```bash
