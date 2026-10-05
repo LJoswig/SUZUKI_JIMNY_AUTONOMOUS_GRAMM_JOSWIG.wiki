@@ -117,9 +117,9 @@ ros2 topic echo <topic_name>
 | **3 – `ackermann_to_steering`** | Steering Board serial connection status and sent steering commands (target steering angle and target steering rate). |
 | **4 – `mode_switching`** | Operating mode and ARM/DISARM status, RC command values (steering input, target steering rate, target steering angle, target velocity), published Ackermann commands, and safety/error messages. |
 
-## 🏁 4. RC Control
+## 4. RC Control
 
-### Ready to drive
+### 🏁 Ready to drive
 Once the 4 terminals are running without errors:
 1. Start the car engine.
 2. Turn on the Herelink handheld controller.
