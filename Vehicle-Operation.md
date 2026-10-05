@@ -173,7 +173,13 @@ Open the relevant file and interpret its data using the table:
 
 <img width="600" alt="csv debug table" src="https://github.com/user-attachments/assets/280b8493-c89c-4ce4-808b-ba333645964c" />
 
-To check whether a CAN module is faulty, replace it with a known working module. Alternatively, use a Saleae logic analyzer to capture and decode CAN messages using Saleae Logic App? can_ids.h CAN message ids und meaaning of data in the .ino Board codes
+Tap into the CAN bus using an external CAN module, and connect the logic analyzer to the module to capture the CAN signals. Connect the logic analyzer to the laptop via USB and use Saleae Logic 2 to record and decode the CAN frames.
+
+<img width="900" alt="Logic Analyzer" src="https://github.com/user-attachments/assets/8e930af0-5a91-4215-8b81-a1e334bbcba8" />
+<img width="900" alt="Saleae" src="https://github.com/user-attachments/assets/48679661-5c4b-42bc-8468-40ec7042107c" />
+
+
+Use can_ids.h to identify the CAN message IDs and the corresponding .ino board code to determine what the data bytes represent.
 
 **Issue:** No steering control - the vehicle does not respind to steering commands 
 
