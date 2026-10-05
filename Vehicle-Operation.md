@@ -194,14 +194,16 @@ Tap into the CAN bus using an external CAN module, and connect the logic analyze
 
 Use can_ids.h to identify the CAN message IDs and the corresponding .ino board code to determine what the data bytes represent.
 
-**Issue:** No steering control - the vehicle does not respond to steering commands 
+**Issue:** No steering control - the vehicle does not respond to steering commands
+
+**Solution:** Connect the Steering Board to a laptop and open the Arduino IDE Serial Monitor. Use the debug commands (enable steering controller (e), send steering targets (s20, s-20, s0), disable steering controller (d)) implemented in steer_try_serial_only.ino to check whether the steering wheel responds. In the Serial Monitor:
+```bash
+e
+s20
+s-20
+s0
+d
+```
 
 
-
-
-
- 
-CAN (Hinweis CAN Module häufig broken, tab into CAN Messages), Serial Monitor Arduini IDE LEDs
-
-Der tatsächlich vom SteerfBoard gewählte Modus muss anhand seiner Logik beziehungsweise seiner Debug-Rückmeldung geprüft werden.
-Notes:USB Treiber, ros2 run topic signal_error Hinweis Jetson, LEDs..., Arduino reflash, ...
+Notes: AxelBrake Ziffern, Terminal Notes, LEDs
