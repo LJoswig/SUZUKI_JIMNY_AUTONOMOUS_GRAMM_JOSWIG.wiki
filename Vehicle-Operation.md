@@ -49,7 +49,7 @@ All the working repository is currently on the Jetson. To control it, you need t
 
 ---
 
-##  3. Boot Procedure
+##  3. ROS Terminals
 1. Connect the Jetson and hardware as described in [Section 1](#1-jetson-hardware-connection) (Jetson Hardware Connection).
 2. Connect the Ethernet cable from your laptop to the Jetson.
 3. Switch the Jimny’s ignition ON, but **do not start the engine yet**.
