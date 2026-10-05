@@ -173,14 +173,13 @@ Jetson ───── Steering Board  → baud rates must match
 
 Check that the baud rates in to_vehicle.py and ackermann_to_steering_serial_final.py match Serial.begin(...) in the corresponding .ino codes.
 ```bash
-baud_rate = 115200
-Serial.begin(115200);
+Python:   baud_rate = 115200
+Arduino:  Serial.begin(115200);
 ```
 
+**Issue:** No longitudinal control; the vehicle does not respond to throttle or brake commands.
 
-**Issue:** Jetson -> SteerfBoard -> CAN communication failure - no longitudinal control; the vehicle does not respond to throttle or brake commands.
-
-**Solution:** The SteerfBoard selects and sends the operating mode via the CAN bus to the AxelBrake and Brake Board: MANUAL (0), AUTO (1), or EMERGENCY (2). Check the SteerfBoard debug CSV file for troubleshooting:
+**Solution:** The SteerfBoard selects and sends the operating mode via CAN bus to the AxelBrake and Brake Board: MANUAL (0), AUTO (1), or EMERGENCY (2). Check the SteerfBoard debug CSV file for troubleshooting:
 ```bash
 ls -lt ~/workspaces/jimny/jimny_ws/sterf_debug_*.csv
 ```
@@ -193,10 +192,9 @@ Tap into the CAN bus using an external CAN module, and connect the logic analyze
 <img width="900" alt="Logic Analyzer" src="https://github.com/user-attachments/assets/8e930af0-5a91-4215-8b81-a1e334bbcba8" />
 <img width="900" alt="Saleae" src="https://github.com/user-attachments/assets/48679661-5c4b-42bc-8468-40ec7042107c" />
 
-
 Use can_ids.h to identify the CAN message IDs and the corresponding .ino board code to determine what the data bytes represent.
 
-**Issue:** No steering control - the vehicle does not respind to steering commands 
+**Issue:** No steering control - the vehicle does not respond to steering commands 
 
 
 
