@@ -1,11 +1,12 @@
 # **To-Do-Now** 
 * 420 Steering Target Degree error
-* Vehicle Operation + Troubleshooting wiki (Lisa)
+* Vehicle Operation + Troubleshooting wiki... (Lisa)
 * KiCAD clone (Lisa)
 * Kabelplan fertig (Caro) 
 * Vibration damping concept + emergency button mount (Lisa&Caro)
 * Practice RC control (Lisa&Caro)
 * Keep up with/Update Project Timeline wiki: diary, weekly plan, adjust project goals (Lisa&Caro)
+* Clip for steering wheel wires
 
 ***
 
