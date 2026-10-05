@@ -163,6 +163,21 @@ ros2 topic echo /signal_error
 ```
 `<H,0>` indicates disarmed, `<H,1>` indicates armed + ok, and `<H,2>` indicates armed + error.
 
+**Issue:** Jetson -> Arduino Boards communication failure
+
+**Solution:** Serial:
+
+Jetson ───── SteerfBoard     → baud rates must match
+
+Jetson ───── Steering Board  → baud rates must match
+
+Check that the baud rates in to_vehicle.py and ackermann_to_steering_serial_final.py match Serial.begin(...) in the corresponding .ino codes.
+```bash
+baud_rate = 115200
+Serial.begin(115200);
+```
+
+
 **Issue:** Jetson -> SteerfBoard -> CAN communication failure - no longitudinal control; the vehicle does not respond to throttle or brake commands.
 
 **Solution:** The SteerfBoard selects and sends the operating mode via the CAN bus to the AxelBrake and Brake Board: MANUAL (0), AUTO (1), or EMERGENCY (2). Check the SteerfBoard debug CSV file for troubleshooting:
