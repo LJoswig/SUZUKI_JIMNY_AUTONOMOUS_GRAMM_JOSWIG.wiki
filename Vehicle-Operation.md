@@ -103,40 +103,19 @@ python3 ackermann_to_steering_serial_final.py /dev/ttyUSB0
 cd ~/workspaces/jimny/jimny_ws
 ros2 run mode_switching switch
 ```
-Each terminal displays status messages, debug output, and errors from the program running in it. To view ROS topic data, open an additional SSH terminal and run:
+Each terminal runs one ROS2 node. To view the available ROS topics and their data:
 ```bash
 ros2 topic list
 ros2 topic echo <topic_name>
 ```
-...
 <img width="900" alt="ROS2 terminal output" src="https://github.com/user-attachments/assets/209481da-f2cd-404d-9b83-3c66a6ab8761" />
 
-
-| Terminal | Main purpose |
-|---|---|
-| **1 – `cuberos`** | Receives CubePilot data and publishes GPS, RC inputs, IMU, and heartbeat data as ROS topics. |
-| **2 – `to_vehicle`** | Displays connection status, outgoing commands (`CMD_TO_STERF`), and serial errors. Saves SteerfBoard debug data to a CSV file. |
-| **3 – `ackermann_to_steering`** | Sends steering commands to the Steering Board via serial communication. 
-| **4 – `mode_switching`** | Selects the command source based on the operating mode and displays ARM/DISARM status. |
-
-
-
-
-
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Terminal | Output
--- | --
-1 – cuberos | CubePilot connection status and errors. The node publishes GPS, RC, IMU, and heartbeat data as ROS topics.
-2 – to_vehicle | Serial connection status and errors for the SteerfBoard, plus DBG lines when enabled in the debug code.
-3 – ackermann_to_steering | Serial connection status, debug messages, and errors for the Steering Board. The program sends steering commands.
-4 – mode_switching | ARM/DISARM messages and other mode or error messages implemented in the code.
-
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+| Terminal | Displayed Output |
+| --- | --- |
+| **1 – `cuberos`** | CubePilot data publishing (GPS data, raw GPS data, RC channels, and CubePilot mode). |
+| **2 – `to_vehicle`** | SteerfBoard serial connection status and `CMD_TO_STERF` commands (target velocity, target acceleration, actual GPS speed, safety state). |
+| **3 – `ackermann_to_steering`** | Steering Board serial connection status and sent steering commands (target steering angle and target steering rate). |
+| **4 – `mode_switching`** | Operating mode and ARM/DISARM status, RC command values (steering input, target steering rate, target steering angle, target velocity), published Ackermann commands, and safety/error messages. |
 
 ## 🛠 5. Troubleshooting
 
@@ -206,4 +185,4 @@ d
 ```
 
 
-Notes: AxelBrake Ziffern, Terminal Notes, LEDs
+Notes: AxelBrake Ziffern, Terminal Notes
