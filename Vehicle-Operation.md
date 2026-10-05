@@ -134,7 +134,7 @@ sudo poweroff
 ```
 Wait for the Jetson LEDs to turn off completely before disconnecting the power source.
 
-## 🛠 5. Troubleshooting
+## 5. Troubleshooting
 
 **Issue:** CH341 driver not loaded after reboot - the driver file ch341.ko is already on the Jetson, but it may not load automatically after restarting. As a result, the USB ports for the connected boards may not appear under /dev/ttyCH341* or /dev/ttyUSB*.
 
