@@ -202,4 +202,4 @@ d
 ```
 
 
-Notes: AxelBrake Ziffern, Terminal Notes, Pictures
+Notes: AxelBrake Ziffern, Terminal Notes, Pictures, open csv file
