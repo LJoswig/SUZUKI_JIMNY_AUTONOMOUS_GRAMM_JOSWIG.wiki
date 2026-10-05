@@ -44,6 +44,8 @@ All the working repository is currently on the Jetson. To control it, you need t
    ```bash
    ssh user@192.168.50.2
    ```
+   ✓ You are now in the Jetson’s terminal.   
+
 
 ---
 
@@ -103,9 +105,10 @@ ros2 run mode_switching switch
 ```
 Each terminal displays status messages, debug output, and errors from the program running in it. To view ROS topic data, open an additional SSH terminal and run:
 ```bash
+ros2 topic list
 ros2 topic echo <topic_name>
 ```
-
+...
 <img width="900" alt="ROS2 terminal output" src="https://github.com/user-attachments/assets/209481da-f2cd-404d-9b83-3c66a6ab8761" />
 
 
@@ -151,7 +154,35 @@ sudo make install
 ```
 After rebooting, verify that the driver is loaded and the serial ports are available.
 
+**Issue:** Herelink -> Cubepilot -> Jetson communication failure.
+
+**Solution:** Check that there are no loose connections. Keep the ROS nodes running and open an additional SSH terminal.
+Check the Jetson’s safety mode which is sent to the SteerfBoard:
+```bash
+ros2 topic echo /signal_error
+```
+`<H,0>` indicates disarmed, `<H,1>` indicates armed + ok, and `<H,2>` indicates armed + error.
+
+**Issue:** Jetson -> SteerfBoard -> CAN communication failure - no longitudinal control; the vehicle does not respond to throttle or brake commands.
+
+**Solution:** The SteerfBoard selects and sends the operating mode via the CAN bus to the AxelBrake and Brake Board: MANUAL (0), AUTO (1), or EMERGENCY (2). Check the SteerfBoard debug CSV file for troubleshooting:
+```bash
+ls -lt ~/workspaces/jimny/jimny_ws/sterf_debug_*.csv
+```
+Open the relevant file and interpret its data using the table:
+
+<img width="600" alt="csv debug table" src="https://github.com/user-attachments/assets/280b8493-c89c-4ce4-808b-ba333645964c" />
+
+To check whether a CAN module is faulty, replace it with a known working module. Alternatively, use a Saleae logic analyzer to capture and decode CAN messages using Saleae Logic App? can_ids.h CAN message ids und meaaning of data in the .ino Board codes
+
+**Issue:** No steering control - the vehicle does not respind to steering commands 
 
 
 
-Notes:USB Treiber, ros2 run topic signal_error Hinweis Jetson, Arduino reflash, ...
+
+
+ 
+CAN (Hinweis CAN Module häufig broken, tab into CAN Messages), Serial Monitor Arduini IDE LEDs
+
+Der tatsächlich vom SteerfBoard gewählte Modus muss anhand seiner Logik beziehungsweise seiner Debug-Rückmeldung geprüft werden.
+Notes:USB Treiber, ros2 run topic signal_error Hinweis Jetson, LEDs..., Arduino reflash, ...
