@@ -1,12 +1,16 @@
 # **To-Do-Now** 
+* look into what is done with camera
+* camera integration
+* jetson, battery and transformer mounting
+* improve brake actuator so that cable routing is more defined + cable mounting is more reliable
 * Loose connection steering + clip for steering wheel wires
-* USB0<->USB1 Code<->sudo dmsg -w
-* Vehicle Operation + Troubleshooting wiki... (Lisa)
+* USB0<->USB1 Code<->sudo dmsg -w (done?)
+* Vehicle Operation + Troubleshooting wiki... (Lisa done (?), Caro read over it)
 * KiCAD clone (Lisa)
-* Kabelplan fertig (Caro) 
+* Kabelplan fertig (Caro upload left only) 
 x Vibration damping concept + emergency button mount (Lisa&Caro)
-* Practice RC control... (Lisa&Caro)
-* Keep up with/Update Project Timeline wiki: diary, weekly plan, adjust project goals (Lisa&Caro)
+x Practice RC control... (Lisa&Caro)
+x Keep up with/Update Project Timeline wiki: diary, weekly plan, adjust project goals (Lisa&Caro)
 x 420 Steering Target Degree error
 
 
@@ -101,6 +105,8 @@ Week 28/09-04/10 RC Control Victory
 * made box for electronics on left side incl. vibration proofing
 
 Week 05-11/10 
+* reliable RC control, understood steering troubleshooting, made steering more reliable/stable, understood brake troubleshooting
+* finished mount for cable box
 
 Week 12-18/10
 
