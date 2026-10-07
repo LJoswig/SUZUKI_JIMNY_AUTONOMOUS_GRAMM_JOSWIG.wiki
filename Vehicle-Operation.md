@@ -149,7 +149,7 @@ cd ~/ch341ser_linux-main/driver
 sudo make install
 ```
 After rebooting, verify that the driver is loaded and the serial ports are available.
-
+---
 **Issue:** Herelink -> Cubepilot -> Jetson communication failure.
 
 **Solution:** Check that there are no loose connections. Keep the ROS nodes running and open an additional SSH terminal.
