@@ -216,4 +216,4 @@ e
 ```
 then test steering angles like s10, if that works, steering should work again
 
-Notes: AxelBrake Ziffern, Terminal Notes, Pictures, open csv file
+Notes: AxelBrake Ziffern, Terminal Notes, open csv file
