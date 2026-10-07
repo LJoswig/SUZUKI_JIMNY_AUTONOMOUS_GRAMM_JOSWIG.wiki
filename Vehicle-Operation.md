@@ -172,7 +172,7 @@ Move the Herelink controls and verify that the values change. Check the Jetsonâ€
 ```bash
 ros2 topic echo /signal_error
 ```
-`<H,0>` disarmed, `<H,1>` armed + ok, `<H,2>` armed + error if no Cube heartbeat is received for more than 2 seconds.
+`<H,0>` disarmed, `<H,1>` armed + ok, `<H,2>` armed + error. If no Cube heartbeat is received for more than 2 seconds while armed, it switches to <H,2>.
 
 ***
 
