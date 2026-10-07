@@ -1,20 +1,21 @@
 #  Operation Guide: Jetson & RC Jimny
 
-This wiki page covers Jetson setup, SSH access, ROS Nodes running, and RC control of the Jimny. Read this page in full before operating the system.
+This wiki page covers Jetson setup, SSH access, running ROS nodes and RC control of the Jimny. Read this page in full before operating the system.
 
 ***
 ## 1. Jetson Hardware Connection
 Before powering on the system, check that all cables are securely connected (see [Cable Plan](LINK)).
 1. **Car battery:** Connect the cable from the vehicle’s 12 V battery to the supply cable for the boards and motor driver.
 2. **HDMI dummy plug:** Connect it **before powering on the Jetson**. It simulates a connected monitor and is used for headless operation in the current setup.
-3. **Lithium-ion battery:** Plug the power supply cable into the Jetson. A DC–DC converter is connected between the battery and the Jetson. ⚠️ **Warning:** Check the voltage of the 6S Li-ion battery (10500 mAh) with a multimeter before use. It should be above 24 V for an estimated runtime of 2–3 hours. Recharge the battery if its voltage drops below 21 V.
+3. **Lithium-Ion battery:** Plug the power supply cable into the Jetson. A DC–DC converter is connected between the battery and the Jetson. ⚠️ **Warning:** Check the voltage of the 6S Li-Ion battery (10500 mAh) with a multimeter before use. It should be above 24 V for an estimated runtime of 2–3 hours. Recharge the battery if its voltage drops below 21 V.
 4. **Cube Orange:** Plug the Cube Orange USB cable into the vertical slot of the Jetson.
 5. **Steering Board and Steerf Board:** Plug the two USB cables into the horizontal USB ports (one top and one bottom). The physical order does not matter.
-<img width="700" alt="ChatGPT-Bild 7  Okt  2026, 13_13_37" src="https://github.com/user-attachments/assets/738d0b7a-db64-4438-a31a-0360c190933b" />
-<img width="700" alt="ChatGPT-Bild 7  Okt  2026, 13_13_46" src="https://github.com/user-attachments/assets/c594bfc2-1ae6-4529-a764-8926e61d17f9" />
-<img width="700" alt="ChatGPT-Bild 7  Okt  2026, 13_14_18" src="https://github.com/user-attachments/assets/ab83e87f-f517-40f9-b39d-c50f0285e9fa" />
+<img width="750" alt="car battery" src="https://github.com/user-attachments/assets/b1835547-8ef6-44ee-806f-a47da13671ec" />
+<img width="750" alt="Jetson cable" src="https://github.com/user-attachments/assets/679a403a-93a7-4531-b048-a2556525ecdb" />
+<img width="750" alt="Jetson battery" src="https://github.com/user-attachments/assets/b13872ec-980d-474f-9fce-6c606ed8b891" />
 
 ***
+
 ## 2. Jetson SSH Connection
 All the working repository is currently on the Jetson. To control it, you need to access it via SSH from your laptop.
 
@@ -86,7 +87,7 @@ ros2 run cuberos cuberos_node.py
 ```bash
 cd ~/workspaces/jimny/jimny_ws
 ros2 run to_vehicle to_vehicle /dev/ttyUSB1 
-# /device file of SteerfBoard
+# /device file of Steerf Board
 # Use the line below if you installed a CH341 driver:
 # ros2 run to_vehicle to_vehicle /dev/ttyCH341USB1
 ```
@@ -115,7 +116,7 @@ ros2 topic echo <topic_name>
 | **1 – `cuberos`** | CubePilot data publishing (GPS data, raw GPS data, RC channels, and CubePilot mode). |
 | **2 – `to_vehicle`** | Steerf Board serial connection status and `CMD_TO_STERF` commands (target velocity, target acceleration, actual GPS speed, safety state). |
 | **3 – `ackermann_to_steering`** | Steering Board serial connection status and sent steering commands (target steering angle and target steering rate). |
-| **4 – `mode_switching`** | Operating mode and ARM/DISARM status, RC command values (steering input, target steering rate, target steering angle, target velocity), published Ackermann commands, and safety/error messages. |
+| **4 – `mode_switching`** | Operating mode and ARM/DISARM status, RC command values (steering input, target steering rate, target steering angle, target velocity), published ackermann commands, and safety/error messages. |
 
 ## 4. RC Control
 
@@ -152,10 +153,10 @@ After rebooting, verify that the driver is loaded and the serial ports are avail
 
 ***
 
-**Issue:** Herelink -> Cubepilot -> Jetson communication failure.
+**Issue:** Herelink -> Cube Orange -> Jetson communication failure.
 
 **Solution:** Check that there are no loose connections. Keep the ROS nodes running and open an additional SSH terminal.
-Check the Jetson’s safety mode which is sent to the SteerfBoard:
+Check the Jetson’s safety mode which is sent to the Steerf Board:
 ```bash
 ros2 topic echo /signal_error
 ```
@@ -181,7 +182,7 @@ Arduino:  Serial.begin(115200);
 
 **Issue:** No longitudinal control - the vehicle does not respond to throttle or brake commands.
 
-**Solution:** The SteerfBoard selects and sends the operating mode via CAN bus to the AxelBrake and Brake Board: MANUAL (0), AUTO (1), or EMERGENCY (2). Check the SteerfBoard debug CSV file for troubleshooting:
+**Solution:** The Steerf Board selects and sends the operating mode via CAN bus to the AxelBrake and Brake Board: MANUAL (0), AUTO (1), or EMERGENCY (2). Check the Steerf Board debug CSV file for troubleshooting:
 ```bash
 ls -lt ~/workspaces/jimny/jimny_ws/sterf_debug_*.csv
 ```
@@ -189,7 +190,7 @@ Open the relevant file and interpret its data using the table:
 
 <img width="600" alt="csv debug table" src="https://github.com/user-attachments/assets/280b8493-c89c-4ce4-808b-ba333645964c" />
 
-Tap into the CAN bus using an external CAN module, and connect the logic analyzer to the module to capture the CAN signals. Connect the logic analyzer to the laptop via USB and use Saleae Logic 2 to record and decode the CAN frames.
+Tap into the CAN bus using an external CAN module, and connect a logic analyzer to the module to capture the CAN signals. Connect the logic analyzer to the laptop via USB and use the program Saleae Logic 2 to record and decode the CAN frames.
 
 <img width="900" alt="Logic Analyzer" src="https://github.com/user-attachments/assets/8e930af0-5a91-4215-8b81-a1e334bbcba8" />
 <img width="900" alt="Saleae" src="https://github.com/user-attachments/assets/48679661-5c4b-42bc-8468-40ec7042107c" />
@@ -200,11 +201,11 @@ Use can_ids.h to identify the CAN message IDs and the corresponding .ino board c
 
 **Issue:** No steering control - the vehicle does not respond to steering commands.
 
-**Solution:** Initially, try restarting the car engine to restart the steering board. If that doesn't work, connect the Steering Board to a laptop and open the Arduino IDE Serial Monitor. Use the debug commands (enable steering controller (e), send steering targets (s20, s-20, s0), disable steering controller (d)) implemented in steer_try_serial_only.ino to check whether the steering wheel responds. In the Serial Monitor:
+**Solution:** Initially, try restarting the car engine to restart the steering board. If that doesn't work, connect the Steering Board to a laptop and open the Arduino IDE Serial Monitor. Use the debug commands (enable steering controller (e), send steering targets (s20, s-20, s0), disable steering controller (d), set zero steering position(z)) implemented in steer_try_serial_only.ino to check whether the steering wheel responds. In the Serial Monitor:
 ```bash
 e
-s20
-s-20
+s10
+s-10
 s0
 d
 ```
