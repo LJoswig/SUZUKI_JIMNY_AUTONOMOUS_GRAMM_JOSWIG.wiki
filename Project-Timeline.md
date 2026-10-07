@@ -1,5 +1,4 @@
 # **To-Do-Now** 
-x 420 Steering Target Degree error
 * Loose connection steering + clip for steering wheel wires
 * USB0<->USB1 Code<->sudo dmsg -w
 * Vehicle Operation + Troubleshooting wiki... (Lisa)
@@ -8,6 +7,7 @@ x 420 Steering Target Degree error
 x Vibration damping concept + emergency button mount (Lisa&Caro)
 * Practice RC control... (Lisa&Caro)
 * Keep up with/Update Project Timeline wiki: diary, weekly plan, adjust project goals (Lisa&Caro)
+x 420 Steering Target Degree error
 
 
 ***
