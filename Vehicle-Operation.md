@@ -168,7 +168,7 @@ Move the Herelink controls and verify that the values change. Check the Jetsonâ€
 ```bash
 ros2 topic echo /signal_error
 ```
-`<H,0>` indicates disarmed, `<H,1>` indicates armed + valid signal, and `<H,2>` indicates armed + invalid CubePilot signal.
+`<H,0>` disarmed, `<H,1>` armed + Cube signal valid, and `<H,2>` armed + Cube signal invalid.
 
 ***
 
