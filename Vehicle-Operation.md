@@ -153,14 +153,22 @@ After rebooting, verify that the driver is loaded and the serial ports are avail
 
 ***
 
-**Issue:** Herelink -> Cube Orange -> Jetson communication failure.
+**Issue:** Herelink -> Cube Orange -> Jetson -> ´cuberos.py` communication failure.
 
-**Solution:** Check that there are no loose connections. Keep the ROS nodes running and open an additional SSH terminal.
-Check the Jetson’s safety mode which is sent to the Steerf Board:
+**Solution:** Check that there are no loose cable connections. Keep the ROS nodes running and open an additional SSH terminal. Check the Cube Orange connection on the Jetson:
+```bash
+ls /dev/ttyACM*
+```
+The Cube Orange should appear as `dev/ttyACM0` or `dev/tty/ACM1`.
+Check whether RC data is received from the Herelink controller:
+```bash
+ros2 topic echo/rc_inputs
+```
+Move the Herelink controls and verify that the values change. Check the Jetson’s safety mode which is sent to the Steerf Board:
 ```bash
 ros2 topic echo /signal_error
 ```
-`<H,0>` indicates disarmed, `<H,1>` indicates armed + ok, and `<H,2>` indicates armed + error.
+`<H,0>` indicates disarmed, `<H,1>` indicates armed + valid signal, and `<H,2>` indicates armed + invalid CubePilot signal.
 
 ***
 
@@ -217,4 +225,4 @@ e
 ```
 then test steering angles like s10, if that works, steering should work again
 
-Notes: AxelBrake Ziffern, Terminal Notes, open csv file
+Notes: AxelBrake Ziffern, Terminal Notes, open csv file, geh Troubleshoot durch
