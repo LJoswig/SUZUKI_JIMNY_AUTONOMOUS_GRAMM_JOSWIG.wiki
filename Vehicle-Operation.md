@@ -9,7 +9,7 @@ Before powering on the system, check that all cables are securely connected (see
 2. **HDMI dummy plug:** Connect it **before powering on the Jetson**. It simulates a connected monitor and is used for headless operation in the current setup.
 3. **Lithium-ion battery:** Plug the power supply cable into the Jetson. A DC–DC converter is connected between the battery and the Jetson. ⚠️ **Warning:** Check the voltage of the 6S Li-ion battery (10500 mAh) with a multimeter before use. It should be above 24 V for an estimated runtime of 2–3 hours. Recharge the battery if its voltage drops below 21 V.
 4. **Cube Orange:** Plug the Cube Orange USB cable into the vertical slot of the Jetson.
-5. **Steering Board and SteerfBoard:** Plug the two USB cables into the horizontal USB ports (one top and one bottom). The physical order does not matter.
+5. **Steering Board and Steerf Board:** Plug the two USB cables into the horizontal USB ports (one top and one bottom). The physical order does not matter.
 <img width="700" alt="ChatGPT-Bild 7  Okt  2026, 13_13_37" src="https://github.com/user-attachments/assets/738d0b7a-db64-4438-a31a-0360c190933b" />
 <img width="700" alt="ChatGPT-Bild 7  Okt  2026, 13_13_46" src="https://github.com/user-attachments/assets/c594bfc2-1ae6-4529-a764-8926e61d17f9" />
 <img width="700" alt="ChatGPT-Bild 7  Okt  2026, 13_14_18" src="https://github.com/user-attachments/assets/ab83e87f-f517-40f9-b39d-c50f0285e9fa" />
@@ -113,7 +113,7 @@ ros2 topic echo <topic_name>
 | Terminal | Displayed Output |
 | --- | --- |
 | **1 – `cuberos`** | CubePilot data publishing (GPS data, raw GPS data, RC channels, and CubePilot mode). |
-| **2 – `to_vehicle`** | SteerfBoard serial connection status and `CMD_TO_STERF` commands (target velocity, target acceleration, actual GPS speed, safety state). |
+| **2 – `to_vehicle`** | Steerf Board serial connection status and `CMD_TO_STERF` commands (target velocity, target acceleration, actual GPS speed, safety state). |
 | **3 – `ackermann_to_steering`** | Steering Board serial connection status and sent steering commands (target steering angle and target steering rate). |
 | **4 – `mode_switching`** | Operating mode and ARM/DISARM status, RC command values (steering input, target steering rate, target steering angle, target velocity), published Ackermann commands, and safety/error messages. |
 
