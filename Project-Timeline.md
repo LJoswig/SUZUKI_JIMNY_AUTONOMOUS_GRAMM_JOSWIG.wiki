@@ -11,7 +11,7 @@ x Kabelplan fertig (Caro upload left only)
 x Vibration damping concept + emergency button mount (Lisa&Caro)
 x Practice RC control... (Lisa&Caro)
 x Keep up with/Update Project Timeline wiki: diary, weekly plan, adjust project goals (Lisa&Caro)
-x 420 Steering Target Degree error
+x- 420 Steering Target Degree error
 
 
 ***
