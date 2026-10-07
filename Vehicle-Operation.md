@@ -153,22 +153,26 @@ After rebooting, verify that the driver is loaded and the serial ports are avail
 
 ***
 
-**Issue:** Herelink -> Cube Orange -> Jetson -> ´cuberos.py` communication failure.
+**Issue:** Herelink -> Cube Orange -> Jetson communication failure.
 
 **Solution:** Check that there are no loose cable connections. Keep the ROS nodes running and open an additional SSH terminal. Check the Cube Orange connection on the Jetson:
 ```bash
 ls /dev/ttyACM*
 ```
 The Cube Orange should appear as `dev/ttyACM0` or `dev/tty/ACM1`.
+Check whether Cube Orange heartbeat messages are being received by the Jetson:
+```bash
+ros2 topic echo /heartbeat
+```
 Check whether RC data is received from the Herelink controller:
 ```bash
-ros2 topic echo/rc_inputs
+ros2 topic echo /rc_inputs
 ```
 Move the Herelink controls and verify that the values change. Check the Jetson’s safety mode which is sent to the Steerf Board:
 ```bash
 ros2 topic echo /signal_error
 ```
-`<H,0>` disarmed, `<H,1>` armed + Cube signal valid, and `<H,2>` armed + Cube signal invalid.
+`<H,0>` disarmed, `<H,1>` armed + ok, `<H,2>` armed + error if no Cube heartbeat is received for more than 2 seconds.
 
 ***
 
