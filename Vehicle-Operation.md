@@ -149,7 +149,9 @@ cd ~/ch341ser_linux-main/driver
 sudo make install
 ```
 After rebooting, verify that the driver is loaded and the serial ports are available.
----
+
+***
+
 **Issue:** Herelink -> Cubepilot -> Jetson communication failure.
 
 **Solution:** Check that there are no loose connections. Keep the ROS nodes running and open an additional SSH terminal.
@@ -158,6 +160,8 @@ Check the Jetson’s safety mode which is sent to the SteerfBoard:
 ros2 topic echo /signal_error
 ```
 `<H,0>` indicates disarmed, `<H,1>` indicates armed + ok, and `<H,2>` indicates armed + error.
+
+***
 
 **Issue:** Jetson -> Arduino Boards communication failure.
 
@@ -172,6 +176,8 @@ Check that the baud rates in to_vehicle.py and ackermann_to_steering_serial_fina
 Python:   baud_rate = 115200
 Arduino:  Serial.begin(115200);
 ```
+
+***
 
 **Issue:** No longitudinal control - the vehicle does not respond to throttle or brake commands.
 
@@ -190,9 +196,11 @@ Tap into the CAN bus using an external CAN module, and connect the logic analyze
 
 Use can_ids.h to identify the CAN message IDs and the corresponding .ino board code to determine what the data bytes represent.
 
+***
+
 **Issue:** No steering control - the vehicle does not respond to steering commands.
 
-**Solution:** Connect the Steering Board to a laptop and open the Arduino IDE Serial Monitor. Use the debug commands (enable steering controller (e), send steering targets (s20, s-20, s0), disable steering controller (d)) implemented in steer_try_serial_only.ino to check whether the steering wheel responds. In the Serial Monitor:
+**Solution:** Initially, try restarting the car engine to restart the steering board. If that doesn't work, connect the Steering Board to a laptop and open the Arduino IDE Serial Monitor. Use the debug commands (enable steering controller (e), send steering targets (s20, s-20, s0), disable steering controller (d)) implemented in steer_try_serial_only.ino to check whether the steering wheel responds. In the Serial Monitor:
 ```bash
 e
 s20
@@ -200,6 +208,12 @@ s-20
 s0
 d
 ```
-
+if that does not work, try rezeroing it with 
+```bash
+d
+z
+e
+```
+then test steering angles like s10, if that works, steering should work again
 
 Notes: AxelBrake Ziffern, Terminal Notes, Pictures, open csv file
