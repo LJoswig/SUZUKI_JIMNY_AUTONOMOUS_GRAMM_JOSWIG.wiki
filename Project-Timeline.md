@@ -4,13 +4,13 @@
 * jetson, battery and transformer mounting
 * improve brake actuator so that cable routing is more defined + cable mounting is more reliable
 * Loose connection steering + clip for steering wheel wires
-* USB0<->USB1 Code<->sudo dmsg -w 
-* x Vehicle Operation + Troubleshooting wiki... (Lisa done (?), Caro read over it)
+* Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file 
+* x Vehicle Operation + Troubleshooting wiki (Lisa done, Caro read over it)
 * KiCAD clone (Lisa)
 * x Kabelplan fertig (Caro upload left only) 
 * x Vibration damping concept + emergency button mount (Lisa&Caro)
 * x Practice RC control (Lisa&Caro)
-* x Keep up with/Update Project Timeline wiki: diary, weekly plan, adjust project goals... (Lisa&Caro)
+* Keep up with/Update Project Timeline wiki: diary, weekly plan, adjust project goals (Lisa&Caro)
 * x 420 Steering Target Degree error
 
 
