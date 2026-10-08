@@ -4,7 +4,7 @@
 * jetson, battery and transformer mounting
 * improve brake actuator so that cable routing is more defined + cable mounting is more reliable
 * Loose connection steering + clip for steering wheel wires
-* Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file 
+* Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
 * x Vehicle Operation + Troubleshooting wiki (Lisa done, Caro read over it)
 * KiCAD clone (Lisa)
 * x Kabelplan fertig (Caro upload left only) 
