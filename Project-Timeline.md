@@ -1,4 +1,6 @@
 # **To-Do-Now** 
+* seal cables in roof
+* 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
 * look into what is done with camera
 * camera integration
 * jetson, battery and transformer mounting
