@@ -1,7 +1,8 @@
 # **To-Do-Now** 
+* Jelco video call at 13.10.26 (read report, prepare questions)
 * seal cables in roof
 * 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
-* look into what is done with camera
+* look into what is done with camera + first Jimny camera ssh connection attempt
 * camera integration
 * jetson, battery and transformer mounting
 * improve brake actuator so that cable routing is more defined + cable mounting is more reliable
