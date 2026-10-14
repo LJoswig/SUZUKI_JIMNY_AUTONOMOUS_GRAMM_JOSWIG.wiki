@@ -1,5 +1,5 @@
 # **To-Do-Now** 
-* Jelco video call at 14.10.26 (read report, prepare questions)
+* x Jelco video call at 14.10.26 (read report, prepare questions)
 * seal cables in roof
 * 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
 * x look into what is done with camera + ssh check camera captures data
