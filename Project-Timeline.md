@@ -1,4 +1,5 @@
 # **To-Do-Now** 
+* Test drive out of the base (road segmentation, RC, steering loose cable connections)
 * x prepare presentation at 15.10.26
 * x Jelco video call at 14.10.26 (read report, prepare questions)
 * x seal cables in roof
