@@ -1,14 +1,15 @@
 # **To-Do-Now** 
-* prepare presentation at 15.10.26
+* x prepare presentation at 15.10.26
 * x Jelco video call at 14.10.26 (read report, prepare questions)
-* seal cables in roof
+* x seal cables in roof
 * 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
-* x look into what is done with camera + ssh check camera captures data
+* x look into what is done with camera + first camera integration with ssh check camera captures data
 * jetson, battery and transformer mounting
 * improve brake actuator so that cable routing is more defined + cable mounting is more reliable
 * Loose connection steering + clip for steering wheel wires
 * Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes, Board LED/Number communication (Lisa) 
 * Keep up with/Update Project Timeline wiki: diary, weekly plan, adjust project goals (Lisa&Caro)
+* organised repo
 
 ***
 
