@@ -1,6 +1,5 @@
 # **To-Do-Now**
 * Meeting to recap presentation, week goal, + 
-* Another test drive
 * x Test drive out of the base (road segmentation, RC, steering loose cable connections)
 * x prepare presentation at 15.10.26
 * x Jelco video call at 14.10.26 (read report, prepare questions)
@@ -9,7 +8,7 @@
 * x look into what is done with camera + first camera integration with ssh check camera captures data
 * jetson, battery and transformer mounting
 * improve brake actuator so that cable routing is more defined + cable mounting is more reliable
-* Loose connection steering + clip for steering wheel wires
+* Loose connection steering + clip for steering wheel wires with test drive
 * Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes, Board LED/Number communication (Lisa) 
 * Keep up with/Update Project Timeline wiki: diary, weekly plan, adjust project goals (Lisa&Caro)
 * Organised repo with acutal important/working code, add .ino Code
