@@ -9,7 +9,7 @@
 * Jetson, battery and transformer mounting
 * Fix brake actuator: stepper motor moves in wrong direction 
 * Better 3d mount on stepper motor for cable routing when moving brake pedal
-* Fix loose connection steering + buy new wire clips -> test drive
+* Improve loose connection steering + buy new wire clips -> test drive
 * Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
 * Keep up with/Update Project Roadmap and Diary
 * Organised repo with acutal important/working code, add .ino Code
