@@ -7,7 +7,7 @@
 * 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
 * x look into what is done with camera + first camera integration + check whether camera captures data
 * jetson, battery and transformer mounting
-* improve brake actuator so that cable routing is more reliable (3d stepper motor mount)
+* improve brake actuator: fix bug stepper motor moves in wrong direction + better 3d mount on stepper motor for cable routing
 * fix loose connection steering + buy new clips for steering wheel wires -> test drive
 * Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
 * Keep up with/Update Project Roadmap and Diary
