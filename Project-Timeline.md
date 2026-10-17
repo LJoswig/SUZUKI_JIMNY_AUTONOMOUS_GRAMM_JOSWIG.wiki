@@ -8,7 +8,7 @@
 * x look into what is done with camera + first camera integration + check whether camera captures data
 * jetson, battery and transformer mounting
 * improve brake actuator: fix bug stepper motor moves in wrong direction + better 3d mount on stepper motor for cable routing
-* fix loose connection steering + buy new clips for steering wheel wires -> test drive
+* fix loose connection steering + buy new wire clips -> test drive
 * Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
 * Keep up with/Update Project Roadmap and Diary
 * Organised repo with acutal important/working code, add .ino Code
