@@ -1,22 +1,23 @@
 # **To-Do-Now**
 * x Meeting to recap presentation, week goal 
 * x Test drive out of the base (road segmentation, RC)
-* x prepare presentation at 15.10.26
+* x Prepare presentation at 15.10.26
 * x Jelco video call at 14.10.26 (read report, prepare questions)
-* x seal cables in roof
+* x Seal cables in roof
 * 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
-* x look into what is done with camera + first camera integration + check whether camera captures data
-* jetson, battery and transformer mounting
-* improve brake actuator: fix bug stepper motor moves in wrong direction + better 3d mount on stepper motor for cable routing
-* fix loose connection steering + buy new wire clips -> test drive
+* x Look into what is done with camera + first camera integration + check whether camera captures data
+* Jetson, battery and transformer mounting
+* Fix brake actuator: stepper motor moves in wrong direction 
+* Better 3d mount on stepper motor for cable routing when moving brake pedal
+* Fix loose connection steering + buy new wire clips -> test drive
 * Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
 * Keep up with/Update Project Roadmap and Diary
 * Organised repo with acutal important/working code, add .ino Code
 * Push Jelco’s code from the Jetson to our GitHub repository
 * Global localisation with  ZED camera + external GPS module + ZED SDK -> real-time display of trajectory on map, evaluate usefulness for navigation
 * Look into Stereolabs camera ZED X projects
-* centerline extraction + filter for real-time driving
-* second emergency button via Herelink controller
+* Centerline extraction + filter for real-time driving
+* Second emergency button via Herelink controller
 
 ***
 
