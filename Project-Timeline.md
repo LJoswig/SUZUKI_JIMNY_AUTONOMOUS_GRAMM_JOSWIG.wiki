@@ -18,6 +18,7 @@
 * Look into Stereolabs camera ZED X projects
 * Centerline extraction + filter for real-time driving
 * Second emergency button via Herelink controller
+* Start Jetson perfomance analysis documentation
 
 ***
 
