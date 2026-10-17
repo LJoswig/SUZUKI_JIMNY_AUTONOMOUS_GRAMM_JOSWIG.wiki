@@ -25,7 +25,7 @@
 * Reliable RC Control ⊇ hardware and software fixes
 * Hardware concept ⊇ dust protection, vibration damping
 * Camera Integration ⊇ data capture
-* Perception ⊇ road detection using 2-stage concept (object detection + segmentation), centerline extraction
+* Perception ⊇ road detection using 2-stage concept (object detection + segmentation), centerline extraction, evaluate Jetson performance
 * Actuator reaction ⊇ steering + longitudinal control algorithms, integration into exisitng vehicle control system, 
 * Navgation ⊇ Nav2-based navigation concept, integrating localisation and path planning using global and local costmaps, with support for future sensor integration
 
