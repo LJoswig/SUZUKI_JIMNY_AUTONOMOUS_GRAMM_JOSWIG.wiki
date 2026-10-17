@@ -14,7 +14,7 @@
 * Keep up with/Update Project Roadmap and Diary
 * Organised repo with acutal important/working code, add .ino Code
 * Push Jelco’s code from the Jetson to our GitHub repository
-* Global localisation with  ZED camera + external GPS module + ZED SDK -> real-time display of trajectory on map, evaluate usefulness for navigation
+* Global localisation with ZED camera + external GPS module + ZED SDK -> real-time display of trajectory on map, evaluate usefulness for navigation, analyse and plot recorded GPS data
 * Look into Stereolabs camera ZED X projects
 * Centerline extraction + filter for real-time driving
 * Second emergency button via Herelink controller
