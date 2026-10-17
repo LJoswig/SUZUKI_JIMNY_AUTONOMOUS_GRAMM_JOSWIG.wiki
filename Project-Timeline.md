@@ -21,10 +21,12 @@
 * Reliable RC Control ⊇ hardware and software fixes
 * Hardware concept ⊇ dust protection, vibration damping
 * Camera Integration ⊇ data capture
-* Perception ⊇ road detection (2-stage perception concept object detection + road segmentation)
-* Actuator reaction ⊇ on perception data input, integration control system                                => Autonomous Driving
-* Navigation ⊇ global localization, concept
+* Perception ⊇ road detection using 2-stage concept (object detection + segmentation), centerline extraction
 
+(2-stage concept object detection + segmentation -> visualise with coloured overly), centerline extraction
+* Actuator reaction ⊇ on perception data input, integration control system                              
+* Navigation ⊇ global localization, concept
+=> Autonomous Driving
 
 * Restore existing system ⊇ hardware fixes, cable management, system setup, reliable RC control
 * Integrate camera-based perception into control system ⊇ image processing, road detection, basic obstacle detection, perception data output, corresponding actuator reactions
