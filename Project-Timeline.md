@@ -1,18 +1,19 @@
 # **To-Do-Now**
-* x Meeting to recap presentation, week goal, + 
-* x Test drive out of the base (road segmentation, RC, steering loose cable connections)
+* x Meeting to recap presentation, week goal 
+* x Test drive out of the base (road segmentation, RC)
 * x prepare presentation at 15.10.26
 * x Jelco video call at 14.10.26 (read report, prepare questions)
 * x seal cables in roof
 * 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
-* x look into what is done with camera + first camera integration with ssh check camera captures data
+* x look into what is done with camera + first camera integration + check whether camera captures data
 * jetson, battery and transformer mounting
-* improve brake actuator so that cable routing is more defined + cable mounting is more reliable
-* Loose connection steering + clip for steering wheel wires with test drive
-* Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes, Board LED/Number communication (Lisa) 
+* improve brake actuator so that cable routing is more reliable
+* Loose connection steering + buy new clips for steering wheel wires -> test drive
+* Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
 * Keep up with/Update Project Roadmap and Diary
 * Organised repo with acutal important/working code, add .ino Code
 * Push Jelco’s code from the Jetson to our GitHub repository
+* Global localization with  ZED camera + external GPS module + ZED SDK -> real-time display of trajectory on map, evaluate usefulness for navigation
 
 ***
 
