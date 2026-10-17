@@ -14,6 +14,7 @@
 * Organised repo with acutal important/working code, add .ino Code
 * Push Jelco’s code from the Jetson to our GitHub repository
 * Global localization with  ZED camera + external GPS module + ZED SDK -> real-time display of trajectory on map, evaluate usefulness for navigation
+* Look into Stereolabs camera ZED X projects
 
 ***
 
