@@ -17,6 +17,15 @@
 ***
 
 # **Project Goals**
+* GitHub repo ⊇ organised source code, wiki documentation, wiring diagram, reults, future work
+* Reliable RC Control ⊇ hardware and software fixes
+* Hardware concept ⊇ dust protection, vibration damping
+* Camera Integration ⊇ data capture
+* Perception ⊇ road detection (2-stage perception concept object detection + road segmentation)
+* Actuator reaction ⊇ on perception data input, integration control system                                => Autonomous Driving
+* Navigation ⊇ global localization, concept
+
+
 * Restore existing system ⊇ hardware fixes, cable management, system setup, reliable RC control
 * Integrate camera-based perception into control system ⊇ image processing, road detection, basic obstacle detection, perception data output, corresponding actuator reactions
 * Develop autonomous navigation ⊇ GPS-based localization, waypoint navigation, global path planning, local path planning
