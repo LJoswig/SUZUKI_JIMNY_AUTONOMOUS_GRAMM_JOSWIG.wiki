@@ -22,17 +22,10 @@
 * Hardware concept ⊇ dust protection, vibration damping
 * Camera Integration ⊇ data capture
 * Perception ⊇ road detection using 2-stage concept (object detection + segmentation), centerline extraction
-
-(2-stage concept object detection + segmentation -> visualise with coloured overly), centerline extraction
-* Actuator reaction ⊇ on perception data input, integration control system                              
-* Navigation ⊇ global localization, concept
+* Actuator reaction ⊇ steering + longitudinal control algorithms, integration into exisitng vehicle control system
+* Navgation ⊇ Nav2-based navigation concept, integrating localisation and path planning using global and local costmaps, with support for future sensor integration
 => Autonomous Driving
 
-* Restore existing system ⊇ hardware fixes, cable management, system setup, reliable RC control
-* Integrate camera-based perception into control system ⊇ image processing, road detection, basic obstacle detection, perception data output, corresponding actuator reactions
-* Develop autonomous navigation ⊇ GPS-based localization, waypoint navigation, global path planning, local path planning
-* Improve hardware and safety ⊇ dust protection, independent emergency braking system
-* Create GitHub repository ⊇ source code, Wiki documentation, wiring diagram, results, future work
 
 # **Project Roadmap**
 Weekly @Friday
