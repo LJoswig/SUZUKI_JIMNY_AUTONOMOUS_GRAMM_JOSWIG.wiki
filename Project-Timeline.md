@@ -15,6 +15,8 @@
 * Push Jelco’s code from the Jetson to our GitHub repository
 * Global localization with  ZED camera + external GPS module + ZED SDK -> real-time display of trajectory on map, evaluate usefulness for navigation
 * Look into Stereolabs camera ZED X projects
+* centerline extraction + filter for real-time driving
+* 2. emergency button via Herelink controller
 
 ***
 
@@ -24,10 +26,10 @@
 * Hardware concept ⊇ dust protection, vibration damping
 * Camera Integration ⊇ data capture
 * Perception ⊇ road detection using 2-stage concept (object detection + segmentation), centerline extraction
-* Actuator reaction ⊇ steering + longitudinal control algorithms, integration into exisitng vehicle control system
+* Actuator reaction ⊇ steering + longitudinal control algorithms, integration into exisitng vehicle control system, 
 * Navgation ⊇ Nav2-based navigation concept, integrating localisation and path planning using global and local costmaps, with support for future sensor integration
 
-=> Autonomous Driving
+=> Autonomous Driving with RC override
 
 
 # **Project Roadmap**
