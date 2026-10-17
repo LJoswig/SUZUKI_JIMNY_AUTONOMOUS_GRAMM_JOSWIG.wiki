@@ -7,16 +7,16 @@
 * 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
 * x look into what is done with camera + first camera integration + check whether camera captures data
 * jetson, battery and transformer mounting
-* improve brake actuator so that cable routing is more reliable
-* Loose connection steering + buy new clips for steering wheel wires -> test drive
+* improve brake actuator so that cable routing is more reliable (3d stepper motor mount)
+* fix loose connection steering + buy new clips for steering wheel wires -> test drive
 * Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
 * Keep up with/Update Project Roadmap and Diary
 * Organised repo with acutal important/working code, add .ino Code
 * Push Jelco’s code from the Jetson to our GitHub repository
-* Global localization with  ZED camera + external GPS module + ZED SDK -> real-time display of trajectory on map, evaluate usefulness for navigation
+* Global localisation with  ZED camera + external GPS module + ZED SDK -> real-time display of trajectory on map, evaluate usefulness for navigation
 * Look into Stereolabs camera ZED X projects
 * centerline extraction + filter for real-time driving
-* 2. emergency button via Herelink controller
+* second emergency button via Herelink controller
 
 ***
 
