@@ -19,6 +19,7 @@
 * Centerline extraction + filter for real-time driving
 * Second emergency button via Herelink controller
 * Start Jetson perfomance analysis documentation
+* Steering saftey behaviour: if steering signal lost -> 100% brake and steering restart
 
 ***
 
