@@ -11,7 +11,7 @@
 * Better 3d mount on stepper motor for cable routing when moving brake pedal
 * Improve loose connection steering + buy new wire clips -> test drive
 * Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
-* Keep up with/Update Project Roadmap and Diary
+* Keep up with/Update Project Goals and Project Roadmap and Diary
 * Organised repo with acutal important/working code, add .ino Code
 * Push Jelco’s code from the Jetson to our GitHub repository
 * x Global localisation with ZED camera + external GPS module + ZED SDK -> real-time display of trajectory on map, analyse and plot recorded GPS data
