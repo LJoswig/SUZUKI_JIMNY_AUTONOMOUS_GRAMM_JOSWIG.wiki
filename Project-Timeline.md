@@ -21,6 +21,7 @@
 * Second emergency button via Herelink controller
 * Start Jetson perfomance analysis documentation
 * Software task: Steering saftey behaviour: if steering signal lost -> 100% brake and steering restart
+* 3d print for camera mount
 
 ***
 
