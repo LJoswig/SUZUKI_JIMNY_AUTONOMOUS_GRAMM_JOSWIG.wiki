@@ -31,7 +31,7 @@
 * Camera Integration ⊇ data capture
 * Perception ⊇ road detection using 2-stage concept (object detection + segmentation), centerline extraction, evaluate Jetson performance
 * Actuator reaction ⊇ steering + longitudinal control algorithms, integration into exisitng vehicle control system, 
-* Navgation ⊇ Nav2-based navigation concept integrating localisation, path planning, costmaps, with support for future sensor integration
+* Navgation ⊇ Nav2 concept integrating localisation, path planning, costmaps, with support for future sensor integration
 
 => Autonomous Driving with RC override
 
