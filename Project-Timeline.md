@@ -1,27 +1,25 @@
 # **To-Do-Now**
-* x Meeting to recap presentation, week goal 
-* x Test drive out of the base (road segmentation, RC)
-* x Prepare presentation at 15.10.26
-* x Jelco video call at 14.10.26 (read report, prepare questions)
-* x Seal cables in roof
-* 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
-* x Look into what is done with camera + first camera integration + check whether camera captures data
-* x Jetson, battery and transformer mounting
-* Fix brake actuator: stepper motor moves in wrong direction 
-* Better 3d mount on stepper motor for cable routing when moving brake pedal
-* Improve loose connection steering + buy new wire clips -> test drive
-* Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
-* Keep up with/Update Project Goals and Project Roadmap and Diary
-* Organised repo with acutal important/working code, add .ino Code
-* x Push Jelco’s code from the Jetson to our GitHub repository
-* x Global localisation with ZED camera + external GPS module + ZED SDK -> real-time display of trajectory on map, analyse and plot recorded GPS data
-* Global localisation code on GitHub
-* Look into Stereolabs camera ZED X projects
+
+Priority:
 * Centerline extraction + filter for real-time driving
 * Second emergency button via Herelink controller
 * Start Jetson perfomance analysis documentation
 * Software task: Steering saftey behaviour: if steering signal lost -> 100% brake and steering restart
+
+Side Tasks:
+* (Waiting on connectors and cables) Improve loose connection steering + buy new wire clips -> test drive
+* Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
+* Global localisation plots code on GitHub
+* Look into Stereolabs camera ZED X projects
+* 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
+* Fix brake actuator: stepper motor moves in wrong direction 
+* Better 3d mount on stepper motor for cable routing when moving brake pedal
 * 3d print for camera mount
+
+Alltime:
+* Keep up with/Update Project Goals and Project Roadmap and Diary
+* Organised repo with acutal important/working code, add .ino Code
+* Bring together documentation
 
 ***
 
@@ -128,6 +126,14 @@ Week 05-11/10
 * setup jetson git
 
 Week 12-18/10
+* Test drive out of the base (road segmentation, RC)
+* Prepare presentation at 15.10.26
+* Jelco video call at 14.10.26 (read report, prepare questions)
+* Seal cables in roof
+* Look into what is done with camera + first camera integration + check whether camera captures data
+* Jetson, battery and transformer mounting
+* Push Jelco’s code from the Jetson to our GitHub repository
+* Global localisation with ZED camera + external GPS module + ZED SDK -> real-time display of trajectory on map, analyse and plot recorded GPS data
 
 Week 19-25/10
 
