@@ -1,10 +1,18 @@
 # **To-Do-Now**
+Reminders:
+* Arina/Robi about GARMIN Map from Dinokeng, Winter and Summer
+* Ask in Group if apart from Jelco anyone else had worked on Object detection, because came up in presentation
+* Connectors and stuff in google sheet
+* Model number of Jetson send to Johan + remind him of second orin? 
+* Remind Johan to send Details of specific LiDAR + there was something with keyword Lightware -> potentially interesting for emergency stop in autonomous road following if something is in the road
 
 Priority:
 * Centerline extraction + filter for real-time driving
 * Second emergency button via Herelink controller
 * Start Jetson perfomance analysis documentation
 * Software task: Steering saftey behaviour: if steering signal lost -> 100% brake and steering restart
+* play with camera angle (priority because talked about it twice and is quick) -> cut out sky for improved driving
+* Concept for data capture during fence patrol, Johan can provide ZED with USB connection + Raspi5 + SD add-on for Raspi
 
 Side Tasks:
 * (Waiting on connectors and cables) Improve loose connection steering + buy new wire clips -> test drive
