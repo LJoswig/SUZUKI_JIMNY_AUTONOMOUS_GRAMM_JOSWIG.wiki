@@ -9,7 +9,7 @@ Reminders:
 Priority:
 * Centerline extraction + filter for real-time driving
 * Centerline extraction -> autonomous actuator reaction + rc override
-* autonomous saftey stop (depth camera or object detection or LiDAR)
+* autonomous saftey stop when big object on road detected (depth camera or object detection or LiDAR)
 * Second emergency button via Herelink controller
 * automated Jetson perfomance analysis
 * Software task: Steering saftey behaviour: if steering signal lost -> 100% brake and steering restart
