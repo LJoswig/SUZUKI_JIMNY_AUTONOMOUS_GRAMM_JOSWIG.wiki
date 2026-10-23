@@ -23,7 +23,7 @@ Side Tasks:
 * Fix brake actuator: stepper motor moves in wrong direction 
 * Better 3d mount on stepper motor for cable routing when moving brake pedal
 * 3d print for camera mount
-* wiki Page road detection, aus VSCOde ssh, rust desk (main.py)
+* wiki Page road detection, aus VSCode ssh, rust desk (main.py)
 
 Alltime:
 * Keep up with/Update Project Goals and Project Roadmap and Diary
