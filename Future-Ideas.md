@@ -8,4 +8,4 @@ This page contains ideas that came up and should be tackled, but that are not a 
 # Robustness ToDos
 * integrate steering board into CAN-Bus
 * Gimbal for camera
-* GSM/4G for Jimny Range
+* GSM/4G for Jimny range
