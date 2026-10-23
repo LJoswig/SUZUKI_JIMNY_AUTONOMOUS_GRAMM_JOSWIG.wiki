@@ -1,10 +1,10 @@
 # **To-Do-Now**
 Reminders:
-* Arina/Robi about GARMIN Map from Dinokeng, Winter and Summer
-* Ask in Group if apart from Jelco anyone else had worked on Object detection, because came up in presentation
-* Connectors and stuff in google sheet
-* Model number of Jetson send to Johan + remind him of second orin? 
-* Remind Johan to send Details of specific LiDAR + there was something with keyword Lightware -> potentially interesting for emergency stop in autonomous road following if something is in the road
+* (check in in few days) Arina/Robi about GARMIN Map from Dinokeng, Winter and Summer
+* x Ask in Group if apart from Jelco anyone else had worked on Object detection, because came up in presentation
+* x Connectors and stuff in google sheet
+* x Model number of Jetson send to Johan + remind him of second orin? 
+* x Remind Johan to send Details of specific LiDAR + there was something with keyword Lightware -> potentially interesting for emergency stop in autonomous road following if something is in the road
 
 Priority:
 * Centerline extraction + filter for real-time driving
@@ -20,7 +20,7 @@ Side Tasks:
 * (Waiting on connectors and cables) Improve loose connection steering + buy new wire clips -> test drive
 * Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
 * Global localisation plots code on GitHub
-* Look into Stereolabs camera ZED X projects
+* x Look into Stereolabs camera ZED X projects
 * 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
 * Fix brake actuator: stepper motor moves in wrong direction 
 * Better 3d mount on stepper motor for cable routing when moving brake pedal
