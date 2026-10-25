@@ -7,11 +7,11 @@ Reminders:
 * x Remind Johan to send Details of specific LiDAR + there was something with keyword Lightware -> potentially interesting for emergency stop in autonomous road following if something is in the road
 
 Priority:
-* Centerline extraction + filter for real-time driving
-* Centerline extraction -> autonomous actuator reaction + rc override
+* (test only) Centerline extraction + filter for real-time driving
+* (wip, first test ready) Centerline extraction -> autonomous actuator reaction + rc override
 * autonomous saftey stop when big object on road detected (depth camera or object detection or LiDAR)
-* Second emergency button via Herelink controller
-* automated Jetson perfomance analysis
+* (test) Second emergency button via Herelink controller
+* (automated Jetson perfomance analysis)
 * Software task: Steering saftey behaviour: if steering signal lost -> 100% brake and steering restart
 * play with camera angle (priority because talked about it twice and is quick) -> cut out sky for improved driving
 * Concept for data capture during fence patrol, Johan can provide ZED with USB connection + Raspi5 + SD add-on for Raspi/alternatives
@@ -20,7 +20,6 @@ Side Tasks:
 * (Waiting on connectors and cables) Improve loose connection steering + buy new wire clips -> test drive
 * Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
 * Global localisation + recording.svo!! für testing dokumentieren
-* x Look into Stereolabs camera ZED X projects
 * 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
 * Fix brake actuator: stepper motor moves in wrong direction 
 * Better 3d mount on stepper motor for cable routing when moving brake pedal
@@ -147,6 +146,10 @@ Week 12-18/10
 * Global localisation with ZED camera + external GPS module + ZED SDK -> real-time display of trajectory on map, analyse and plot recorded GPS data
 
 Week 19-25/10
+* Look into Stereolabs camera ZED X projects
+* concept for fence partrol data capture
+* demo for promo videos
+* improved centerline detection
 
 Week 26/10-1/11
 
