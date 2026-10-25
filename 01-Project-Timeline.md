@@ -19,7 +19,7 @@ Priority:
 Side Tasks:
 * (Waiting on connectors and cables) Improve loose connection steering + buy new wire clips -> test drive
 * Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
-* Global localisation
+* Global localisation + recording.svo!! für testing dokumentieren
 * x Look into Stereolabs camera ZED X projects
 * 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
 * Fix brake actuator: stepper motor moves in wrong direction 
