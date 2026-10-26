@@ -14,7 +14,7 @@ Priority:
 * (automated Jetson perfomance analysis)
 * Software task: Steering saftey behaviour: if steering signal lost -> 100% brake and steering restart
 * play with camera angle (priority because talked about it twice and is quick) -> cut out sky for improved driving
-* Concept for data capture during fence patrol, Johan can provide ZED with USB connection + Raspi5 + SD add-on for Raspi/alternatives
+* Concept for data capture during fence patrol, wiki for longterm goal
 
 Side Tasks:
 * (Waiting on connectors and cables) Improve loose connection steering + buy new wire clips -> test drive
