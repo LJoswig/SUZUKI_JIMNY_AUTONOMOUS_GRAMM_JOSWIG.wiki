@@ -7,24 +7,21 @@ Reminders:
 * x Remind Johan to send Details of specific LiDAR + there was something with keyword Lightware -> potentially interesting for emergency stop in autonomous road following if something is in the road
 
 Priority:
-* (test only) Centerline extraction + filter for real-time driving
 * (wip, first test ready) Centerline extraction -> autonomous actuator reaction + rc override
 * autonomous saftey stop when big object on road detected (depth camera or object detection or LiDAR)
-* (test) Second emergency button via Herelink controller
-* (automated Jetson perfomance analysis)maybe with fan not necessary anymore
-* Software task: Steering saftey behaviour: if steering signal lost -> 100% brake and steering restart
-* play with camera angle (priority because talked about it twice and is quick) -> cut out sky for improved driving
+* WIP Software task: Steering saftey behaviour: if steering signal lost -> 100% brake and steering restart
 * x Concept for data capture during fence patrol -> define next setps concept approval
 
 Side Tasks:
 * (Waiting on connectors and cables) Improve loose connection steering + buy new wire clips -> test drive
 * Troubleshooting clarify: USB0<->USB1 Code<->sudo dmsg -w, CSV file, Terminal Notes (Lisa) 
 * Global localisation + recording.svo!! für testing wiki dokumentieren
-* 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
-* Fix brake actuator: stepper motor moves in wrong direction 
-* Better 3d mount on stepper motor for cable routing when moving brake pedal
-* (Lisa is working on it)3d print for camera mount
+* (Caro) 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
+* (Fix brake actuator: stepper motor moves in wrong direction )
+* (Caro) Better 3d mount on stepper motor for cable routing when moving brake pedal
+* (Caro) renew brake cables
 * wiki Page road detection, centerline extraction, Operation:aus VSCode ssh, rust desk, main.py
+* (automated Jetson perfomance analysis)
 
 Alltime:
 * Keep up with/Update Project Goals and Project Roadmap and Diary
@@ -152,8 +149,14 @@ Week 19-25/10
 * improved centerline detection
 
 Week 26/10-1/11
+* Centerline extraction + filter for real-time driving
+* test setup for thermal camera
+* Second emergency button via Herelink controller
+* Concept for data capture during fence patrol
+* play with camera angle (priority because talked about it twice and is quick) -> no change
 
 Week 02-08/11
+* (Lisa is working on it)3d print for camera mount
 
 Week 09-15/11
 
