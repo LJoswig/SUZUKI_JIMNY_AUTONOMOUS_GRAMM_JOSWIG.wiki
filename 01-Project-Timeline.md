@@ -1,15 +1,11 @@
 # **To-Do-Now**
 Reminders:
 * (check in in few days) Arina/Robi about GARMIN Map from Dinokeng, Winter and Summer
-* x Ask in Group if apart from Jelco anyone else had worked on Object detection, because came up in presentation
-* x Connectors and stuff in google sheet
-* x Model number of Jetson send to Johan + remind him of second orin? 
 * x Remind Johan to send Details of specific LiDAR + there was something with keyword Lightware -> potentially interesting for emergency stop in autonomous road following if something is in the road
 
 Priority:
 * (wip, first test ready) Centerline extraction -> autonomous actuator reaction + rc override
 * autonomous saftey stop when big object on road detected (depth camera or object detection or LiDAR)
-* WIP Software task: Steering saftey behaviour: if steering signal lost -> 100% brake and steering restart
 * x Concept for data capture during fence patrol -> define next setps concept approval
 
 Side Tasks:
@@ -156,7 +152,8 @@ Week 26/10-1/11
 * play with camera angle (priority because talked about it twice and is quick) -> no change
 
 Week 02-08/11
-* (Lisa is working on it)3d print for camera mount
+* 3d print for camera mount
+* Software task: Steering saftey behaviour: if steering signal lost -> 100% brake and steering restart
 
 Week 09-15/11
 
