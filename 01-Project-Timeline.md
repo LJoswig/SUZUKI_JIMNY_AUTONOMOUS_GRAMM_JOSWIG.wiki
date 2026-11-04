@@ -15,7 +15,6 @@ Side Tasks:
 * (Caro) 3D print to make antennas on roof in 45 degree angle -> look at orangecube docu first if this is actually the case
 * (Fix brake actuator: stepper motor moves in wrong direction )
 * (Caro) Better 3d mount on stepper motor for cable routing when moving brake pedal
-* (Caro) renew brake cables
 * wiki Page road detection, centerline extraction, Operation:aus VSCode ssh, rust desk, main.py
 * (automated Jetson perfomance analysis)
 
@@ -154,6 +153,7 @@ Week 26/10-1/11
 Week 02-08/11
 * 3d print for camera mount
 * Software task: Steering saftey behaviour: if steering signal lost -> 100% brake and steering restart
+* (Caro) renew brake cables
 
 Week 09-15/11
 
