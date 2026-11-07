@@ -6,7 +6,12 @@ Reminders:
 Priority:
 * (wip, first test ready) Centerline extraction -> autonomous actuator reaction + rc override
 * autonomous saftey stop when big object on road detected (depth camera or object detection or LiDAR)
-* x Concept for data capture during fence patrol -> define next setps concept approval
+* Road Data Collection: Model Training workflow + Rasp Pi setup (Lisa) 
+* global map of dinokeng streets with gps
+* decide if needed: evaluate gps accuracy with second module like AirRanger rtk
+* setup nav2 framework
+* fuse road detection into costmap
+* first path planning algorithm
 
 Side Tasks:
 * (Waiting on connectors and cables) Improve loose connection steering + buy new wire clips -> test drive
@@ -154,7 +159,8 @@ Week 02-08/11
 * 3d print for camera mount
 * Software task: Steering saftey behaviour: if steering signal lost -> 100% brake and steering restart
 * (Caro) renew brake cables
-
+* x Concept for data capture during fence patrol -> define next setps concept approval
+* first successfull road following
 Week 09-15/11
 
 Week 16-22/11
