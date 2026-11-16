@@ -1,4 +1,4 @@
-#  Operation Guide: Jetson & RC Jimny
+#  Operation Guide: Jetson & RC Jimny & Autonomous Jimny
 
 This wiki page covers Jetson setup, SSH access, running ROS nodes and RC control of the Jimny. Read this page in full before operating the system.
 
