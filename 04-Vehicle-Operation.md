@@ -2,8 +2,9 @@
 
 This wiki page covers Jetson setup and SSH access, as well as the procedures for transitioning between manual driving, RC operation, and autonomous driving. Read this page in full before operating the system.
 
+***
+## 1. Jetson Hardware Connection
 
-w to  RC control of the Jimny and autonomous driving 
 
 
 
