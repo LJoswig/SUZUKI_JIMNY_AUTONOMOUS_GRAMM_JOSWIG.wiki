@@ -17,8 +17,8 @@ Before powering on the system, check that all cables are securely connected (see
 
 ***
 
-## 2. Jetson SSH Connection...
-All the working repository is currently on the Jetson. To control it, you need to access it via SSH from your laptop.
+## 2. Jetson SSH Connection
+All the working repository is currently on the NVIDIA Jetson. To control it, you need to access it via SSH from your laptop.
 
 1. Connect your laptop to the Jetson using an Ethernet cable.
 2. Open a Linux terminal on your laptop and identify its Ethernet interface name:
@@ -28,7 +28,7 @@ All the working repository is currently on the Jetson. To control it, you need t
    ```
 
    Look for a name like `enp3s0`, `eno1`, or `eth0`.
-3. The Jetson’s Ethernet IP address is `192.168.50.2` in this setup. Assign the IP `192.168.50.10` to your      laptop. In both commands below, replace `enp3s0` with the interface name you found in step 2:
+3. The Jetson’s Ethernet IP address is `192.168.50.2` in this setup. Assign the IP `192.168.50.10` to your laptop. In both commands below, replace `enp3s0` with the interface name you found in step 2:
 
    ```bash
    sudo ip addr add 192.168.50.10/24 dev enp3s0
@@ -51,7 +51,7 @@ All the working repository is currently on the Jetson. To control it, you need t
 
 ---
 
-##  3. ROS Terminals
+##  3. ROS Terminals...
 1. Connect the Jetson and hardware as described in [Section 1](#1-jetson-hardware-connection) (Jetson Hardware Connection).
 2. Connect the Ethernet cable from your laptop to the Jetson.
 3. Switch the Jimny’s ignition ON, but **do not start the engine yet**.
