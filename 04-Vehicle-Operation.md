@@ -1,6 +1,6 @@
 #  Operation Guide: Jetson & RC & Autonomous Jimny
 
-This wiki page covers Jetson setup and SSH access, as well as the procedures for transitioning between manual driving, RC operation, and autonomous driving of the SUZUKI Jimny. Read this page in full before operating the system.
+This wiki page covers Jetson setup and SSH access, as well as the procedures for transitioning between manual driving, RC operation, and autonomous driving of the Suzuki Jimny. Read this page in full before operating the system.
 
 ***
 ## 1. Jetson Hardware Connection
