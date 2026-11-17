@@ -4,7 +4,8 @@ This wiki page covers Jetson setup and SSH access, as well as the procedures for
 
 ***
 ## 1. Jetson Hardware Connection
-Before powering on the system, check that all cables are securely connected (see [Kabelplan.pretty (2).pdf](https://github.com/user-attachments/files/34988145/Kabelplan.pretty.2.pdf)).
+Before powering on the system, check that all cables are securely connected (see
+[Cable Plan.pdf](https://github.com/user-attachments/files/34989379/Cable.Plan.pdf)).
 1. **Car battery:** Connect the cable from the vehicle’s 12 V battery to the supply cable for the boards and motor driver.
 2. **HDMI dummy plug:** Connect it **before powering on the Jetson**. It simulates a connected monitor and is used for headless operation in the current setup.
 3. **Lithium-Ion battery:** Plug the power supply cable into the Jetson. A DC–DC converter is connected between the battery and the Jetson. ⚠️ **Warning:** Check the voltage of the 6S Li-Ion battery (10500 mAh) with a multimeter before use. It should be above 24V for an estimated runtime of 2–3 hours. Recharge the battery if its voltage drops below 21V.
