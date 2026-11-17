@@ -1,6 +1,6 @@
 #  Operation Guide: Jetson & RC & Autonomous Jimny
 
-This wiki page covers Jetson setup and SSH access, as well as the procedures for transitioning between manual driving, RC operation, and autonomous driving of the Suzuki Jimny. Read this page in full before operating the system.
+This wiki page covers Jetson setup and SSH access, as well as the procedures for transitioning between manual driving, RC driving, and autonomous driving of the Suzuki Jimny. Read this page in full before operating the system.
 
 ***
 ## 1. Jetson Hardware Connection
@@ -50,6 +50,9 @@ All the working repository is currently on the NVIDIA Jetson. To control it, you
 
 
 ---
+
+## 3. RC Driving
+To drive the Jimny 
 
 ##  3. ROS Terminals...
 1. Connect the Jetson and hardware as described in [Section 1](#1-jetson-hardware-connection) (Jetson Hardware Connection).
