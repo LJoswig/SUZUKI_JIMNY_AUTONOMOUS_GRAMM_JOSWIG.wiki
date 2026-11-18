@@ -120,8 +120,9 @@ sudo poweroff
 ```
 Wait for the Jetson LEDs to turn off completely before disconnecting the power source.
 
-## 3. Autonomous Driving
+## 4. Autonomous Driving
 
+To switch to autonomous driving, follow the same hardware preparation steps as for RC driving described in [Section 3](#3-rc-driving) (RC Driving)
 
 
 
