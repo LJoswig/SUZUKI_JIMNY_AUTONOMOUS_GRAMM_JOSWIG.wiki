@@ -113,8 +113,8 @@ Once the 4 terminals are running without errors:
 4. Arm.
 
 ### 🛑 Safe Shutdown (CRUCIAL)
-To avoid OS corruption on the Jetson, **ALWAYS do this before disconnecting power from the Jetson**.
-Stop the ROS Nodes. Go to one of the SSH terminals and run:
+Disarm on Herelink controller, stop ROS Nodes, unplug USB-cables, unplug from car battery.
+To avoid OS corruption on the Jetson go to one of the SSH terminals and run:
 ```bash
 sudo poweroff
 ```
