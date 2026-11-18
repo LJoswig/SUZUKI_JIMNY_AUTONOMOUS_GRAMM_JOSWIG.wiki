@@ -94,6 +94,23 @@ ros2 topic list
 ros2 topic echo <topic_name>
 ```
 
+The USB device assignments (USB0 and USB1) may change after reconnection or reboot. 
+
+To list the available serial device files:
+```bash
+ls /dev/tty*CH* /dev/ttyUSB*
+```
+Possible device files include `/dev/ttyUSB0` and `/dev/ttyUSB1`, or with installed CH341 driver `/dev/ttyCH341USB0` and `/dev/ttyCH341USB1`.
+
+To identify which device file belongs to each board, monitor USB events:
+
+```bash
+sudo dmesg -w
+```
+Disconnect and reconnect one board’s USB cable at a time to identify its device file in the terminal.
+
+<img width="900" alt="RC Terminals" src="https://github.com/user-attachments/assets/972743f2-7fdc-44ac-8a78-3ef90d1c9e2a" />
+
 
 
 
