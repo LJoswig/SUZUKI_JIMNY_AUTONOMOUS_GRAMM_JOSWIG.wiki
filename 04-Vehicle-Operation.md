@@ -175,16 +175,12 @@ Other stop triggers include lost road detection, missing steering commands for m
 ros2 topic echo /signal_error
 ```
 3. Disarm, clear the stop, and re-arm when safe.
+
 Known Bottleneck: The road segmentation model needs more training data to reliably detect roads. Inaccurate road detection affects centerline extraction and autonomous steering and may trigger stops.
 
 
 
 
-Once the 4 terminals are running without errors:
-1. Start the car engine.
-2. Turn on the Herelink handheld controller.
-3. Select Manual mode.
-4. Arm.
 
 
 
