@@ -258,18 +258,9 @@ Use can_ids.h to identify the CAN message IDs and the corresponding .ino board c
 
 **Issue:** No steering control - the vehicle does not respond to steering commands.
 
-**Solution:** Initially, try restarting the car engine to restart the steering board. If that doesn't work, connect the Steering Board to a laptop and open the Arduino IDE Serial Monitor. Use the debug commands (enable steering controller (e), send steering targets (s20, s-20, s0), disable steering controller (d), set zero steering position(z)) implemented in steer_try_serial_only.ino to check whether the steering wheel responds. In the Serial Monitor:
+**Solution:** Connect the USB cable of the Steering Board to a laptop and open the Arduino IDE Serial Monitor. Use the debug commands implemented in steerbok.ino to test steering (enable steering controller (e), send steering targets (s20, s-20, s0), disable steering controller (d), set zero steering position(z)). In the Serial Monitor:
 ```bash
 e
 s10
-s-10
-s0
-d
 ```
-if that does not work, try rezeroing it with 
-```bash
-d
-z
-e
-```
-then test steering angles like s10, if that works, steering should work again
+Note: Send s10 within 1 second after e. Otherwise, the Steering Board enters Hold Mode. Alternatively, temporarily increase SERIAL_TIMEOUT_MS in steerbok.ino from 1000 to 60000 (60 seconds) and reflash the Steering Board. Restore it to 1000 after testing to ensure communication loss between the Jetson and the Steering Board is detected quickly during normal operation.
