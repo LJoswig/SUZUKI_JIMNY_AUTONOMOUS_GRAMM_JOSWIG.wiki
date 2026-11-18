@@ -122,12 +122,29 @@ Wait for the Jetson LEDs to turn off completely before disconnecting the power s
 
 ## 4. Autonomous Driving
 
-To switch to autonomous driving, follow the same hardware preparation steps as for RC driving described in [Section 3](#3-rc-driving) (RC Driving). Open VS Code on your laptop and connect to the Jetson using Remote SSH.
+To switch to autonomous driving, follow the same hardware preparation steps as for RC driving described in [Section 3](#3-rc-driving) (RC Driving). Connect the roof-mounted ZED X camera to the Jetson before powering it on to ensure device detection. Open VS Code on your laptop and connect to the Jetson using Remote SSH.
 
 ### Running ROS Nodes
 Open 4 separate terminals in VS Code and start the same four ROS nodes used for RC driving.
 
-**Terminal 5 ():**
+**Terminal 5 (Road Segmentation + Centerline Extraction + Autonomous Stop):**
+
+```bash
+cd ~/Documents/Jelco/final/yolo-efficientvit-sam
+source .venv_yolo_efficientvit_sam/bin/activate
+python3 main.py
+```
+This starts the ZED camera perception pipeline, including YOLO-based road detection, SAM road segmentation, centerline extraction and filtering, and depth-based autonomous obstacle detection. The processed camera feed can be viewed through the browser-based live visualization. Open the link displayed in the terminal in VS Code.
+
+To switch between live camera input and recorded SVO footage, edit:
+
+```bash
+cd ~/Documents/Jelco/final/yolo-efficientvit-sam/utils
+vim config.py
+```
+Change INPUT_MODE to "live" for the ZED X camera or "svo" for recorded footage. Save the changes and restart main.py.
+
+**Terminal 6
 
 
 
