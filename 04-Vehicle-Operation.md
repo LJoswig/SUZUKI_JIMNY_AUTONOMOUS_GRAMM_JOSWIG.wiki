@@ -165,10 +165,12 @@ ros2 topic echo /signal_error
 4. To return to RC driving, switch to Manual mode. The vehicle can remain armed.
 
 **Safety Stop**
+
 Keep the Herelink emergency stop ready. The joystick acts as a dead-man stick. Releasing it for more than 0.2 seconds triggers a stop.
 Other stop triggers include lost road detection, missing steering commands for more than 0.3 seconds, or obstacle detection on road.
 
 **After a Saety Stop:**
+
 1. Release joystick.
 2. Check Terminal 7:
 ```bash
