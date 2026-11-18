@@ -164,14 +164,12 @@ ros2 topic echo /signal_error
 3. Hold the right joystick forward to drive. The Jimny follows the detected road autonomously and stops autonomosly if obstacle on road detected. Current maximum speed set on 5 km/h.
 4. To return to RC driving, switch to Manual mode. The vehicle can remain armed.
 
-**Safety Stop**
-
+**Safety Stop:**
 Keep the Herelink emergency stop ready. The joystick acts as a dead-man stick. Releasing it for more than 0.2 seconds triggers a stop.
 Other stop triggers include lost road detection, missing steering commands for more than 0.3 seconds, or obstacle detection on road.
 
 **After a Saety Stop:**
-
-1. Release joystick.
+1. Release dead-man stick.
 2. Check Terminal 7:
 ```bash
 ros2 topic echo /signal_error
@@ -179,98 +177,6 @@ ros2 topic echo /signal_error
 3. Disarm, clear the stop, and re-arm when safe.
 
 Known Bottleneck: The road segmentation model needs more training data to reliably detect roads. Inaccurate road detection affects centerline extraction and autonomous steering and may trigger stops.
-
-
-
-
-
-
-
-
-##  3. ROS Terminals...
-1. Connect the Jetson and hardware as described in [Section 1](#1-jetson-hardware-connection) (Jetson Hardware Connection).
-2. Connect the Ethernet cable from your laptop to the Jetson.
-3. Switch the Jimny’s ignition ON, but **do not start the engine yet**.
-4. Open **4 separate terminals** on your laptop and connect to the Jetson via SSH in each one.
-
-### Identify USB Ports
-
-Before running the ROS nodes, list the serial device files:
-
-```bash
-ls /dev/tty*CH* /dev/ttyUSB*
-```
-
-Possible device files include `/dev/ttyUSB0` and `/dev/ttyUSB1`, or with installed CH341 driver `/dev/ttyCH341USB0` and `/dev/ttyCH341USB1`.
-
-To identify which device file belongs to each board, monitor USB events:
-
-```bash
-sudo dmesg -w
-```
-Disconnect and reconnect one board’s USB cable at a time to identify its device file in the terminal.
-
-**Note:** Linux device files may change after a reboot/reconnection; check before each session.
-
-### Running ROS2 Nodes
-Run one of the following command blocks in each of the 4 opened terminals.
-
-**Terminal 1 (cuberos):**
-```bash
-cd ~/workspaces/jimny/jimny_ws
-ros2 run cuberos cuberos_node.py
-```
-**Terminal 2 (to_vehicle):**
-```bash
-cd ~/workspaces/jimny/jimny_ws
-ros2 run to_vehicle to_vehicle /dev/ttyUSB1 
-# /device file of Steerf Board
-# Use the line below if you installed a CH341 driver:
-# ros2 run to_vehicle to_vehicle /dev/ttyCH341USB1
-```
-**Terminal 3 (ackermann_to_steering):**
-```bash
-cd ~/ackermann_to_steering_serial
-python3 ackermann_to_steering_serial_final.py /dev/ttyUSB0
-# /device file of Steering Board
-# Use the line below if you installed a CH341 driver:
-# python3 ackermann_to_steering_serial_final.py /dev/ttyCH341USB0
-```
-**Terminal 4 (mode_switching):**
-```bash
-cd ~/workspaces/jimny/jimny_ws
-ros2 run mode_switching switch
-```
-Each terminal runs one ROS2 node. To view the available ROS topics and their data:
-```bash
-ros2 topic list
-ros2 topic echo <topic_name>
-```
-<img width="900" alt="ROS2 terminal output" src="https://github.com/user-attachments/assets/209481da-f2cd-404d-9b83-3c66a6ab8761" />
-
-| Terminal | Displayed Output |
-| --- | --- |
-| **1 – `cuberos`** | CubePilot data publishing (GPS data, raw GPS data, RC channels, and CubePilot mode). |
-| **2 – `to_vehicle`** | Steerf Board serial connection status and `CMD_TO_STERF` commands (target velocity, target acceleration, actual GPS speed, safety state). |
-| **3 – `ackermann_to_steering`** | Steering Board serial connection status and sent steering commands (target steering angle and target steering rate). |
-| **4 – `mode_switching`** | Operating mode and ARM/DISARM status, RC command values (steering input, target steering rate, target steering angle, target velocity), published ackermann commands, and safety/error messages. |
-
-## 4. RC Control
-
-### 🏁 Ready to drive
-Once the 4 terminals are running without errors:
-1. Start the car engine.
-2. Turn on the Herelink handheld controller.
-3. Select Manual mode.
-4. Arm.
-
-### 🛑 Safe Shutdown (CRUCIAL)
-To avoid OS corruption on the Jetson, **ALWAYS do this before disconnecting power from the Jetson**.
-Stop the ROS Nodes. Go to one of the SSH terminals and run:
-```bash
-sudo poweroff
-```
-Wait for the Jetson LEDs to turn off completely before disconnecting the power source.
 
 ## 5. 🛠 Troubleshooting
 
