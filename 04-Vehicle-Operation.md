@@ -53,7 +53,7 @@ The Jimny can be driven manually by a human or remote controlled using the Herel
 Connect the car battery to power the Arduino boards, then power on the Jetson using the lithium-ion battery. Plug in the USB cables as described in 
 [Section 1](#1-jetson-hardware-connection) (Jetson Hardware Connection). Release the E-Stop button.
 
-### Running ROS2 Nodes
+### Running ROS Nodes
 Open **4 separate terminals** on your laptop and connect to the Jetson via SSH in each one. 
 
 **Terminal 1 (cuberos):**
@@ -122,7 +122,12 @@ Wait for the Jetson LEDs to turn off completely before disconnecting the power s
 
 ## 4. Autonomous Driving
 
-To switch to autonomous driving, follow the same hardware preparation steps as for RC driving described in [Section 3](#3-rc-driving) (RC Driving)
+To switch to autonomous driving, follow the same hardware preparation steps as for RC driving described in [Section 3](#3-rc-driving) (RC Driving). Open VS Code on your laptop and connect to the Jetson using Remote SSH.
+
+### Running ROS Nodes
+Open 4 separate terminals in VS Code and start the same four ROS nodes used for RC driving.
+
+**Terminal 5 ():**
 
 
 
