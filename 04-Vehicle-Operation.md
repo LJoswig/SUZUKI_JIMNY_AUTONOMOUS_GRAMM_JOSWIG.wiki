@@ -2,7 +2,6 @@
 
 This wiki page covers Jetson setup and SSH access, as well as the procedures for transitioning between manual driving, RC driving, and autonomous driving of the Suzuki Jimny. Read this page in full before operating the system.
 
-***
 ## 1. Jetson Hardware Connection 
 Before powering on the system, check that all cables are securely connected (see
 [Cable Plan.pdf](https://github.com/user-attachments/files/34989379/Cable.Plan.pdf)).
@@ -14,8 +13,6 @@ Before powering on the system, check that all cables are securely connected (see
 <img width="750" alt="car battery" src="https://github.com/user-attachments/assets/b1835547-8ef6-44ee-806f-a47da13671ec" />
 <img width="750" alt="Jetson cable" src="https://github.com/user-attachments/assets/679a403a-93a7-4531-b048-a2556525ecdb" />
 <img width="750" alt="Jetson battery" src="https://github.com/user-attachments/assets/b13872ec-980d-474f-9fce-6c606ed8b891" />
-
-***
 
 ## 2. Jetson SSH Connection
 All the working repository is currently on the NVIDIA Jetson. To control it, you need to access it via SSH from your laptop.
@@ -47,9 +44,6 @@ All the working repository is currently on the NVIDIA Jetson. To control it, you
    ssh user@192.168.50.2
    ```
    ✓ You are now in the Jetson’s terminal.   
-
-
----
 
 ## 3. RC Driving
 The Jimny can be driven manually by a human or remote controlled using the Herelink RC Controller. Before switching to RC mode, keep the system powered off and press the E-Stop button, which commands 100% braking once powered on. Then switch the green connector from manual driving to the Steering Board connection. Finally, check that the brake cable has sufficient tension, is securely attached, and is not damaged or broken (see images below).
@@ -125,6 +119,10 @@ Stop the ROS Nodes. Go to one of the SSH terminals and run:
 sudo poweroff
 ```
 Wait for the Jetson LEDs to turn off completely before disconnecting the power source.
+
+## 3. Autonomous Driving
+
+
 
 
 
