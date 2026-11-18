@@ -161,12 +161,12 @@ ros2 topic echo /signal_error
 ### 🏁 Ready to drive autonomosly
 1. Switch the Herelink controller to Acro mode.
 2. Arm.
-3. Hold the right joystick forward to drive. The Jimny follows the detected road autonomously and stops autonomosly if obstacle on road. Current maximum speed set on 5 km/h.
-4. To return to RC driving, switch to MANUAL mode. The vehicle can remain armed.
+3. Hold the right joystick forward to drive. The Jimny follows the detected road autonomously and stops autonomosly if obstacle on road detected. Current maximum speed set on 5 km/h.
+4. To return to RC driving, switch to Manual mode. The vehicle can remain armed.
 
 **Safety Stop
 Keep the Herelink emergency stop ready. The joystick acts as a dead-man stick. Releasing it for more than 0.2 seconds triggers a stop.
-Other stop triggers include lost road tracking, missing steering commands for more than 0.3 seconds, or obstacle detection on road.
+Other stop triggers include lost road detection, missing steering commands for more than 0.3 seconds, or obstacle detection on road.
 
 **After a Saety Stop:
 1. Release joystick.
@@ -175,7 +175,7 @@ Other stop triggers include lost road tracking, missing steering commands for mo
 ros2 topic echo /signal_error
 ```
 3. Disarm, clear the stop, and re-arm when safe.
-Known Bottleneck: The road segmentation model needs more training data to reliably detect roads. Inaccurate road detection affects centerline extraction and autonomous steering and may trigger emergency stops.
+Known Bottleneck: The road segmentation model needs more training data to reliably detect roads. Inaccurate road detection affects centerline extraction and autonomous steering and may trigger stops.
 
 
 
