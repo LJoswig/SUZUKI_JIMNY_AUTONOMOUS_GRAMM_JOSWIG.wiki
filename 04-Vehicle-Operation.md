@@ -223,6 +223,8 @@ ros2 topic echo /signal_error
 
 **Solution:** Serial:
 
+Unplug and reconnect the USB cables between the Jetson and the Arduino boards and restart the affected ROS nodes.
+
 Jetson ───── SteerfBoard     → baud rates must match
 
 Jetson ───── Steering Board  → baud rates must match
