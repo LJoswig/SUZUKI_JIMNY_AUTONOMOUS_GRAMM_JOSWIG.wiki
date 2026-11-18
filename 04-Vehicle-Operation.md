@@ -144,8 +144,47 @@ vim config.py
 ```
 Set INPUT_MODE to "live" or "svo". For playback, specify the recording path in SVO_FILE_PATH. Save and restart main.py. With RECORD_RUN_ENABLED = True and INPUT_MODE = "live", main.py automatically records ZED X footage (.svo2) and ROS bag data in /home/user/recordings/ on the Jetson for offline testing.
 
-**Terminal 6
+**Terminal 6 (Autonomous Steering)
 
+```bash
+cd ~/workspaces/jimny/jimny_ws
+ros2 launch centerline_follower shadow_follower.launch.py
+```
+This launches the centerline follower, which computes steering commands based on the detected road centerline.
+
+**Terminal 7
+
+```bash
+ros2 topic echo /signal_error
+```
+
+### 🏁 Ready to drive autonomosly
+1. Switch the Herelink controller to Acro mode.
+2. Arm.
+3. Hold the right joystick forward to drive. The Jimny follows the detected road autonomously and stops autonomosly if obstacle on road. Current maximum speed set on 5 km/h.
+4. To return to RC driving, switch to MANUAL mode. The vehicle can remain armed.
+
+**Safety Stop
+Keep the Herelink emergency stop ready. The joystick acts as a dead-man stick. Releasing it for more than 0.2 seconds triggers a stop.
+Other stop triggers include lost road tracking, missing steering commands for more than 0.3 seconds, or obstacle detection on road.
+
+**After a Saety Stop:
+1. Release joystick.
+2. Check Terminal 7:
+```bash
+ros2 topic echo /signal_error
+```
+3. Disarm, clear the stop, and re-arm when safe.
+Known Bottleneck: The road segmentation model needs more training data to reliably detect roads. Inaccurate road detection affects centerline extraction and autonomous steering and may trigger emergency stops.
+
+
+
+
+Once the 4 terminals are running without errors:
+1. Start the car engine.
+2. Turn on the Herelink handheld controller.
+3. Select Manual mode.
+4. Arm.
 
 
 
