@@ -59,6 +59,44 @@ The Jimny can be driven manually by a human or remote controlled using the Herel
 Connect the car battery to power the Arduino boards, then power on the Jetson using the lithium-ion battery. Plug in the USB cables as described in 
 [Section 1](#1-jetson-hardware-connection) (Jetson Hardware Connection). Release the E-Stop button.
 
+### Running ROS2 Nodes
+Open **4 separate terminals** on your laptop and connect to the Jetson via SSH in each one. 
+
+**Terminal 1 (cuberos):**
+```bash
+cd ~/workspaces/jimny/jimny_ws
+ros2 run cuberos cuberos_node.py
+```
+**Terminal 2 (to_vehicle):**
+```bash
+cd ~/workspaces/jimny/jimny_ws
+ros2 run to_vehicle to_vehicle /dev/ttyUSB1 
+# /device file of Steerf Board
+# Use the line below if you installed a CH341 driver:
+# ros2 run to_vehicle to_vehicle /dev/ttyCH341USB1
+```
+**Terminal 3 (ackermann_to_steering):**
+```bash
+cd ~/ackermann_to_steering_serial
+python3 ackermann_to_steering_serial_final.py /dev/ttyUSB0
+# /device file of Steering Board
+# Use the line below if you installed a CH341 driver:
+# python3 ackermann_to_steering_serial_final.py /dev/ttyCH341USB0
+```
+**Terminal 4 (mode_switching):**
+```bash
+cd ~/workspaces/jimny/jimny_ws
+ros2 run mode_switching switch
+```
+Each terminal runs one ROS2 node. To view the available ROS topics and their data:
+```bash
+ros2 topic list
+ros2 topic echo <topic_name>
+```
+
+
+
+
 ##  3. ROS Terminals...
 1. Connect the Jetson and hardware as described in [Section 1](#1-jetson-hardware-connection) (Jetson Hardware Connection).
 2. Connect the Ethernet cable from your laptop to the Jetson.
