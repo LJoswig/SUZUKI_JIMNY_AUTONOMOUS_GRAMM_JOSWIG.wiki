@@ -111,6 +111,21 @@ Disconnect and reconnect one board’s USB cable at a time to identify its devic
 
 <img width="900" alt="RC Terminals" src="https://github.com/user-attachments/assets/972743f2-7fdc-44ac-8a78-3ef90d1c9e2a" />
 
+### 🏁 Ready to RC drive
+Once the 4 terminals are running without errors:
+1. Start the car engine.
+2. Turn on the Herelink handheld controller.
+3. Select Manual mode.
+4. Arm.
+
+### 🛑 Safe Shutdown (CRUCIAL)
+To avoid OS corruption on the Jetson, **ALWAYS do this before disconnecting power from the Jetson**.
+Stop the ROS Nodes. Go to one of the SSH terminals and run:
+```bash
+sudo poweroff
+```
+Wait for the Jetson LEDs to turn off completely before disconnecting the power source.
+
 
 
 
