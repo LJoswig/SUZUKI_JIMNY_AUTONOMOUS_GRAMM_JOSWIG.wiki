@@ -3,7 +3,7 @@
 This wiki page covers Jetson setup and SSH access, as well as the procedures for transitioning between manual driving, RC driving, and autonomous driving of the Suzuki Jimny. Read this page in full before operating the system.
 
 ***
-## 1. Jetson Hardware Connection
+## 1. Jetson Hardware Connection 
 Before powering on the system, check that all cables are securely connected (see
 [Cable Plan.pdf](https://github.com/user-attachments/files/34989379/Cable.Plan.pdf)).
 1. **Car battery:** Connect the cable from the vehicle’s 12 V battery to the supply cable for the boards and motor driver.
@@ -54,10 +54,8 @@ All the working repository is currently on the NVIDIA Jetson. To control it, you
 ## 3. RC Driving
 The Jimny can be driven manually by a human or remote controlled using the Herelink RC Controller. Before switching to RC mode, keep the system powered off and press the E-Stop button, which commands 100% braking once powered on. Then switch the green connector from manual driving to the Steering Board connection. Finally, check that the brake cable has sufficient tension, is securely attached, and is not damaged or broken (see images below).
 <img width="1800" alt="Dreiteilige Fahrzeugtechnik mit E-Stop" src="https://github.com/user-attachments/assets/a99ad907-277b-43dd-be9f-7f41afcd12fd" />
+Now we connet te power cable of the car battery to power the Arduino BOards. Then we power the Jetson power on the Jetson with Lithium Ion batter      Then we plug int the USB cables into the Jetson. as described in [Section 1](#1-jetson-hardware-connection) (Jetson Hardware Connection). Löse the E-Stop button. Give the Jetosn some time to boost ..
 
-
-
-A human can drive the Jimny manually. If you want to drive remote controlled with the Herelink RC Controller several steps. No power yet Fisr press the Emergency button (which willl result in 100% brake once the system has power), then change the green connector to the one that is connected to the steering board, then change the brae wire that the spannung i good and it has not ripped. See images...
 
 ##  3. ROS Terminals...
 1. Connect the Jetson and hardware as described in [Section 1](#1-jetson-hardware-connection) (Jetson Hardware Connection).
