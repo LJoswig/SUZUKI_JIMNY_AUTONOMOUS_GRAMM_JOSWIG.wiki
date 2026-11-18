@@ -142,7 +142,7 @@ To switch between live camera input and recorded SVO footage, edit:
 cd ~/Documents/Jelco/final/yolo-efficientvit-sam/utils
 vim config.py
 ```
-Change INPUT_MODE to "live" for the ZED X camera or "svo" for recorded footage. Save the changes and restart main.py.
+Set INPUT_MODE to "live" or "svo". For playback, specify the recording path in SVO_FILE_PATH. Save and restart main.py. With RECORD_RUN_ENABLED = True and INPUT_MODE = "live", main.py automatically records ZED X footage (.svo2) and ROS bag data in /home/user/recordings/ on the Jetson for offline testing.
 
 **Terminal 6
 
