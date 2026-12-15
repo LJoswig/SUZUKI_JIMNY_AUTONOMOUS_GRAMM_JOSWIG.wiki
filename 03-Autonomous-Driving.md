@@ -8,7 +8,7 @@ https://docs.stereolabs.com/docs/products/cameras/zedx/specifications
 
 # Autonomous Road Following
 
-The Jimny can follow an unpaved road on its own at walking speed (up to 5 km/h). A single
+Jimny can follow an unpaved road on its own at walking speed (up to 5 km/h). A single
 ZED X camera finds the road, the software extracts the road's centerline, and a pure pursuit
 controller turns that centerline into steering commands. The safety driver keeps control of
 the speed with the RC throttle stick, which works as a dead-man switch.
