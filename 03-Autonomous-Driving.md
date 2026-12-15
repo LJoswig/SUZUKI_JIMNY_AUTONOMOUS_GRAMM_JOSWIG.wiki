@@ -274,7 +274,7 @@ Bridges the CubePilot (MAVLink) to ROS. Relevant outputs:
 |---|---|---|
 | `MANUAL` | RC steering stick | RC throttle stick. The road follower runs in **shadow mode**: commands are computed but ignored. |
 | `ACRO` (with `acro_source = follower`, the default) | **Road follower** (`/centerline_follower/cmd`) | **RC throttle stick as dead-man**: centred = 0, full forward = 1.39 m/s |
-| `LOITER` | Excitation commands (system identification), not used for road following | |
+| `LOITER` | Leftover mode from previous interns that was used for excitation commands (system identification)| |
 
 **Engaging the follower in ACRO.** The follower takes over only from a safe state. Until all
 of the following are true, `mode_switch` holds the steering, sends speed 0 and reports
@@ -304,38 +304,14 @@ text:
 
 `ros2 topic echo /signal_error` is the quickest way to see why the car is not driving.
 
-### 4.4 Steering bridge (`ackermann_to_steering_serial_final.py`)
-
-Lives outside `jimny_ws` in `ackermann_to_steering_serial/`. It subscribes to
-`/ackermann_cmd` and `/signal_error` and talks to the **steering board** (own USB serial
-link, not on CAN).
-
-- Sends steering targets (`s<deg>`, clamped to ±620°) **only** while the flag is 1, there is
-  no steering fault, and the board confirms it is in `TRACK`.
-- Sends a keep-alive every 100 ms. The board itself goes to `HOLD` after 300 ms without
-  messages.
-- Publishes `/steering_feedback` (measured and target angle) and `/steering_status`
-  (`True` = link healthy and no fault).
-
-### 4.5 `to_vehicle`: speed and brake
-
-Subscribes to `/ackermann_cmd` and `/signal_error` and talks to the **sterfBoard** (Arduino
-on USB serial, which drives throttle and brake over CAN).
-
-- Forwards speed, acceleration and jerk. The steering fields are always sent as 0, because
-  the steering goes through the steering bridge.
-- Sends the heartbeat `H,<flag>` every 200 ms, and immediately when the flag changes.
-- Publishes `/feedback_data` (measured speed) and `/sterfboard_emergency` (the sterfBoard's
-  own emergency latch).
-
 ---
 
 ## 5. Safety mechanisms
 
-The design rule: **any problem latches a stop, and only a human can clear it**. A latched stop
+The design rule: **any problem latches a stop, and only a human can clear it**(usually by disarming and arming again). A latched stop
 means flag 2 (full brake), speed 0 and the steering held at its last angle. It stays latched
 until the e-stop button is released, the car is **disarmed**, and the steering and sterfBoard
-links are healthy again. Then the driver arms again to continue.
+links are healthy again. Then the driver arms again to continue. 
 
 ### 5.1 Auto-stop: obstacle detection (in `main.py`, `utils/auto_stop.py`)
 
@@ -399,7 +375,7 @@ These do not stop the car directly, but they make sure a bad perception result t
 ---
 
 ## 6. Running it
-
+**For more details, see page TODO.**
 Start order (car standing, disarmed, `MANUAL`; use the same `ROS_DOMAIN_ID` in every terminal):
 
 1. **Vehicle nodes** (`cuberos_node`, `mode_switch`, `to_vehicle`):
