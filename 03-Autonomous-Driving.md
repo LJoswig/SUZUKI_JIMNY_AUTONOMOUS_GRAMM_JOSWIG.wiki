@@ -8,13 +8,11 @@ https://docs.stereolabs.com/docs/products/cameras/zedx/specifications
 
 # Autonomous Road Following
 
-Jimny can follow an unpaved road on its own at walking speed (up to 5 km/h). A single
-ZED X camera finds the road, the software extracts the road's centerline, and a pure pursuit
-controller turns that centerline into steering commands. The safety driver keeps control of
-the speed with the RC throttle stick, which works as a dead-man switch.
+Jimny can follow an unpaved road on its own at walking speed (tested up to 15 km/h). A
+ZED X camera captures images of the road. Two stage image processing (TODO link Documentation) detects the road and the road's centerline is extracted and a pure pursuit controller turns that centerline into steering commands.
 
 This page explains which part of the system does what, how the parts talk to each other, and
-which safety mechanisms can stop the car. It does not explain the code line by line.
+which safety mechanisms can stop the car.
 
 ---
 
