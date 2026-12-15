@@ -122,7 +122,7 @@ Wait for the Jetson LEDs to turn off completely before disconnecting the power s
 
 ## 4. Autonomous Driving
 
-To switch to autonomous driving, follow the same hardware preparation steps as for RC driving described in [Section 3](#3-rc-driving) (RC Driving). Connect the roof-mounted ZED X camera to the Jetson before powering it on to ensure device detection. Open VS Code on your laptop and connect to the Jetson using Remote SSH.
+To switch to autonomous driving, follow the same hardware preparation steps as for RC driving described in [Section 3](#3-rc-driving) (RC Driving). Connect the roof-mounted ZED X camera to the Jetson before powering it on to ensure device detection. Open VS Code on your laptop and connect to the Jetson using Remote SSH. We worked with a ssh through VSCode, because it handles port forwarding to see the image processing well. Of course, a ssh connection outside of VSCode can also be used to operate the vehicle. To have a visual interface to the Jetson, we used RustDesk as an alternative to port forwarding through VSCode and ssh.
 
 ### Running ROS Nodes
 Open 4 separate terminals in VS Code and start the same four ROS nodes used for RC driving.
