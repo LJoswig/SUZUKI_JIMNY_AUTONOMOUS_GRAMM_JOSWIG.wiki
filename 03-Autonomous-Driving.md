@@ -68,13 +68,11 @@ flowchart LR
     MS -- "/ackermann_cmd, /signal_error" --> ST
 ```
 
-In words:
-
 1. `main.py` turns each camera frame into a **path on the ground** in front of the car and
    publishes it on `/centerline/path`, together with how reliable it is (`/centerline/status`).
    In parallel, it checks the depth image for obstacles and publishes `/stop_request`.
-2. `centerline_follower` picks a point on that path 6 m ahead and computes the steering
-   wheel angle that drives the car through it. It publishes this at 20 Hz on
+2. `centerline_follower` picks a point on that path 6 m ahead (later on a dynamic lookahead distance will make sense) and computes the steering
+   wheel angle that steers the car. It publishes this at 20 Hz on
    `/centerline_follower/cmd`.
 3. `mode_switch` forwards the steering command to `/ackermann_cmd`, but only in **ACRO** mode,
    only when everything is healthy, and with the **speed taken from the RC throttle stick**.
@@ -97,7 +95,7 @@ In words:
   auto-stop only).
 - With `AUTO_STOP_THREADED = True` the camera is grabbed in its **own thread**
   (`utils/camera_thread.py`). That thread runs the auto-stop on **every** frame (30 Hz), so
-  obstacle detection is not slowed down by the neural networks. The perception loop always
+  obstacle detection is not slowed down by the neural networks for road detection. The perception loop always
   takes the newest frame and skips the ones it was too slow for.
 - `INPUT_MODE = "svo"` replays a recorded drive instead of the live camera (for offline
   testing).
@@ -113,6 +111,8 @@ In words:
 4. For the centerline only the **most confident** detection with confidence ≥ 0.25 is used
    (`CENTERLINE_DETECTION_SELECTION = "best"`). This keeps weak detections of grass or
    side tracks out of the path.
+
+**For more information on the road segmentation have a look at the linked Documentation on page (TODO). So far the road segmentation is only trained on data from one afternoon. We strongly recommend to train the model on more diverse training data in the future.**
 
 ### 2.3 Centerline extraction (`utils/centerline.py`)
 
