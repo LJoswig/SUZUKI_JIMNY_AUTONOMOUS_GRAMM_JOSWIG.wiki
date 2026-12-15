@@ -1,0 +1,1 @@
+This page lists the documentation from previous interns. It makes sense to link them once this page has been copied to the WILD Github in order to not break the links.
