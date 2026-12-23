@@ -1,5 +1,6 @@
 ## 1. Overview
 
+The Suzuki Jimny has been modified to support normal human, remote-controlled and autonomous driving. The system integrates a stereo camera, an autopilot controller, an NVIDIA Jetson computer, dedicated micrcontroller boards and the vehicle's existing electronic and mechanical systems. The system architecture is divided into four functional layers: Sensor Input, High-Level Control, Low-Level Control and Actuation, as illustrated in the diagram below.
 
 <img alt="System Architecture Overview" src="https://github.com/user-attachments/assets/56f8e447-7c5a-4664-b775-4af98a8b7d32" />
 
