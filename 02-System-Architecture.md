@@ -6,10 +6,11 @@ The Suzuki Jimny has been modified to support normal human, remote-controlled an
 
 # Sensor Input
 
-* ZED X Stereo Camera: Provides RGB images and depth information for road segmentation, centerline extraction and obstacle detection
-* Herelink RC Unit: Enables remote-controlled vehicle commands and provides operator inputs to the CubePilot
-* Here3 GNSS: Provides geographical positioning and velocity information for vehicle control, global localisation and future navigation applications
+* ZED X Stereo Camera: Provides RGB images and depth information of the vehicle's surroundings for road segmentation, centerline extraction and obstacle detection
+* Remote Control: The RC system allows an operator to control the vehicle remotely using the HereLink controller. RC inputs are received by the CubePilot autopilot controller, which forwards relevant control information to the Jetson. 
+* GPS: The Here3 GNSS module provides geographical positioning and velocity data to the CubePilot.
 
+# High-Level Control
 
 
 ## 2. Jetson Software Architecture
