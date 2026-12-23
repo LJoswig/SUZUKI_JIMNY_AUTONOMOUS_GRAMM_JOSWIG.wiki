@@ -21,6 +21,14 @@ The CubePilot (Cube Orange+) receives RC and GNSS data and forwards relevant inf
 * Detecting obstacles and triggering autonomous safety stops
 * Monitoring safety conditions
 
+The Jetson communicates with the low-level controllers via two USB serial connections:
+| Interface | Connected Board | Transmitted Commands |
+| --- | --- | --- |
+| USB0 | Steering Board | Steering commands |
+| USB1 | SteerfBoard | Velocity and braking commands |
+
+_USB0 and USB1 represent the connections illustrated in the architecture diagram. The actual Linux device names may change when USB devices are reconnected._
+
 ## 2. Jetson Software Architecture
 
 ## 3. Safety Layer
