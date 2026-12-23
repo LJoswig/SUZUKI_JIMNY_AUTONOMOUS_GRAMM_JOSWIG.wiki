@@ -12,6 +12,14 @@ The Suzuki Jimny has been modified to support normal human, remote-controlled an
 
 ### High-Level Control
 
+The CubePilot (Cube Orange+) receives RC and GNSS data and forwards relevant information to the Jetson. The NVIDIA Jetson Orin NX is the main computer. It runs Ubuntu 22.04 and ROS 2 Humble and processes camera and driving-related data. It is responsible for:
+
+* Road segmentation and centerline extraction
+* Autonomous road following
+* Generating steering angle commands
+* Generating velocity and braking commands
+* Detecting obstacles and triggering autonomous safety stops
+* Monitoring safety conditions
 
 ## 2. Jetson Software Architecture
 
