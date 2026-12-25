@@ -29,6 +29,9 @@ The Jetson communicates with the low-level controllers via two USB serial connec
 
 _USB0 and USB1 represent the connections illustrated in the architecture diagram. The actual Linux device names may change when USB devices are reconnected._
 
+### Hardware
+
+
 ## 2. Jetson Software Architecture
 
 ## 3. Safety Layer
